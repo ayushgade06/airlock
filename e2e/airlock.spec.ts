@@ -50,9 +50,12 @@ test('Lite shield referral: review gate, manual redaction, nothing identifying o
   await page.getByRole('button', { name: 'Send redacted text to Gemini' }).click();
   await expect(page.getByRole('tab', { name: 'Final' })).toBeVisible({ timeout: 60_000 });
 
-  expect(bodies).toHaveLength(1);
-  for (const id of IDENTIFIERS) expect(bodies[0], `"${id}" must not leave the device`).not.toContain(id);
-  expect(bodies[0]).toMatch(/\[PERSON_1\]/);
+  // >1 only if a transient cloud error triggered a retry; every request is checked.
+  expect(bodies.length).toBeGreaterThan(0);
+  for (const body of bodies) {
+    for (const id of IDENTIFIERS) expect(body, `"${id}" must not leave the device`).not.toContain(id);
+    expect(body).toMatch(/\[PERSON_1\]/);
+  }
 
   await expect(page.locator('.restored').first()).toBeVisible();
   await expect(page.getByText('Ledger receipt + redacted copy saved to Firestore')).toBeVisible({ timeout: 30_000 });

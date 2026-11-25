@@ -40,7 +40,7 @@ SDK verified: `firebase@13.4.0` / `@firebase/ai@3.1.0`.
 - E2E local: 10/10. E2E against hosted (real reCAPTCHA Enterprise): 10/10.
 - Wire check: the single request to `firebasevertexai.googleapis.com` contained 17 placeholders and no name, phone or UHID.
 - Firestore rules: rejected extra field `original`, `identifiersSent: 1`, a write to another uid, and a ledger delete.
-- App Check enforcement set for `ailogic` and `firestore`.
+- App Check enforcement for `ailogic` and `firestore`: live. A request with no App Check token now gets HTTP 401 (verified 17:31 UTC); the hosted E2E suite still passes 10/10 under enforcement.
 
 ## Known issues / TODO for a Nano-capable machine
 
