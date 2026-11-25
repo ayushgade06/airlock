@@ -142,7 +142,8 @@ Firebase setup (all of it was done from the CLI for this project):
 npx firebase login
 npx firebase use <project-id>
 export FIREBASE_CLI_EXPERIMENTS=ailogic,appcheckadmin
-npx firebase ailogic:providers:enable gemini-developer-api        # then finish AI Logic "Get started" in the console
+npx firebase ailogic:providers:enable gemini-developer-api        # then click "Get started" in Console → AI Logic
+                                                                  # (stores the server-side Gemini key; never in the client)
 npx firebase firestore:databases:create "(default)" --location asia-south1
 npx firebase appcheck:providers:set recaptcha-enterprise --app <appId> --site-key <key>
 npx firebase appcheck:debugtokens:create --app <appId> --no-save-local   # put it in VITE_APPCHECK_DEBUG_TOKEN
