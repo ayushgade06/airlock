@@ -1,0 +1,36 @@
+rules_version = '2';
+// Airlock: only redacted text ever reaches Firestore. Rules enforce owner-only
+// access, a closed schema (no extra fields like "original"), size caps, and an
+// append-only egress ledger whose identifiersSent must be 0.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function isOwner(uid) { return request.auth != null && request.auth.uid == uid; }
+
+    match /users/{uid} {
+      allow read, write: if isOwner(uid)
+        && (request.method == 'get' || request.method == 'list' || request.method == 'delete'
+            || request.resource.data.keys().hasOnly(['createdAt', 'settings']));
+
+      match /documents/{docId} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(['title', 'task', 'redactedInput', 'redactedOutput', 'entityCounts', 'route', 'createdAt'])
+          && request.resource.data.task is string
+          && request.resource.data.get('title', '').size() <= 200
+          && request.resource.data.get('redactedInput', '').size() <= 40000
+          && request.resource.data.get('redactedOutput', '').size() <= 40000;
+      }
+
+      match /ledger/{eventId} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(['docId', 'createdAt', 'model', 'inferenceSource', 'payload', 'charsSent', 'placeholdersSent', 'identifiersSent', 'identifiersRedacted', 'task', 'policyVersion'])
+          && request.resource.data.inferenceSource == 'in_cloud'
+          && request.resource.data.identifiersSent == 0
+          && request.resource.data.payload is string
+          && request.resource.data.payload.size() <= 40000;
+        allow update, delete: if false; // append-only
+      }
+    }
+  }
+}

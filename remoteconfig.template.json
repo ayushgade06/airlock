@@ -1,0 +1,9 @@
+{
+  "parameters": {
+    "cloud_model_name": { "defaultValue": { "value": "gemini-3.5-flash-lite" }, "description": "Cloud model used by AI Logic for redacted text (PREFER_IN_CLOUD).", "valueType": "STRING" },
+    "ondevice_max_input_tokens": { "defaultValue": { "value": "5000" }, "description": "Router threshold: inputs up to this size may run fully on-device.", "valueType": "NUMBER" },
+    "require_review_without_device": { "defaultValue": { "value": "true" }, "description": "Lite shield: require manual review before cloud when Gemini Nano is unavailable.", "valueType": "BOOLEAN" },
+    "detector_chunk_chars": { "defaultValue": { "value": "4800" }, "description": "Chunk size for on-device entity detection.", "valueType": "NUMBER" },
+    "enabled_entity_types": { "defaultValue": { "value": "[\"PERSON\",\"PLACE\",\"ORG\",\"DATE\",\"PHONE\",\"EMAIL\",\"ID\",\"URL\"]" }, "description": "Identifier types that are redacted.", "valueType": "JSON" }
+  }
+}

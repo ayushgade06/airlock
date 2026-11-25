@@ -1,0 +1,238 @@
+@import 'tailwindcss';
+
+/* ---------- tokens ---------- */
+:root {
+  --paper: #f7f5f0;
+  --surface: #fffdf9;
+  --sunken: #efece4;
+  --ink: #1c1f23;
+  --ink-2: #4a4f57;
+  --ink-3: #767b83;
+  --line: #e2ddd2;
+  --line-2: #d3cdbf;
+  --brand: #0f5257;
+  --brand-ink: #ffffff;
+  --brand-soft: #e3eeec;
+
+  --device: #1f8a4c;
+  --device-soft: #e4f2e9;
+  --cloud: #4338ca;
+  --cloud-soft: #e9e8fb;
+  --review: #b45309;
+  --review-soft: #fbefdf;
+  --blocked: #b91c1c;
+  --blocked-soft: #fbe6e4;
+
+  --e-person: #fde7c9;
+  --e-place: #d9ecdf;
+  --e-org: #e3e0f7;
+  --e-date: #dcebf5;
+  --e-contact: #f6dfe6;
+  --e-id: #ece6d6;
+
+  --shadow-sm: 0 1px 0 rgb(28 31 35 / 0.04), 0 1px 2px rgb(28 31 35 / 0.06);
+  --shadow-md: 0 1px 0 rgb(28 31 35 / 0.04), 0 8px 24px -8px rgb(28 31 35 / 0.18);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: #121416;
+    --surface: #1a1d20;
+    --sunken: #0e1012;
+    --ink: #eceae4;
+    --ink-2: #b6b8bb;
+    --ink-3: #8a8e94;
+    --line: #2b2f34;
+    --line-2: #3a3f45;
+    --brand: #5fb3b3;
+    --brand-ink: #0b1f20;
+    --brand-soft: #18302f;
+    --device: #4cc282;
+    --device-soft: #15301f;
+    --cloud: #9b95ff;
+    --cloud-soft: #232149;
+    --review: #f0a54a;
+    --review-soft: #352510;
+    --blocked: #f07b72;
+    --blocked-soft: #3a1714;
+    --e-person: #4a3616;
+    --e-place: #1d3a27;
+    --e-org: #2c2950;
+    --e-date: #183447;
+    --e-contact: #47222e;
+    --e-id: #3a3324;
+    --shadow-sm: 0 1px 0 rgb(0 0 0 / 0.3);
+    --shadow-md: 0 10px 30px -10px rgb(0 0 0 / 0.6);
+    color-scheme: dark;
+  }
+}
+:root[data-theme='dark'] {
+  --paper: #121416;
+  --surface: #1a1d20;
+  --sunken: #0e1012;
+  --ink: #eceae4;
+  --ink-2: #b6b8bb;
+  --ink-3: #8a8e94;
+  --line: #2b2f34;
+  --line-2: #3a3f45;
+  --brand: #5fb3b3;
+  --brand-ink: #0b1f20;
+  --brand-soft: #18302f;
+  --device: #4cc282;
+  --device-soft: #15301f;
+  --cloud: #9b95ff;
+  --cloud-soft: #232149;
+  --review: #f0a54a;
+  --review-soft: #352510;
+  --blocked: #f07b72;
+  --blocked-soft: #3a1714;
+  --e-person: #4a3616;
+  --e-place: #1d3a27;
+  --e-org: #2c2950;
+  --e-date: #183447;
+  --e-contact: #47222e;
+  --e-id: #3a3324;
+  --shadow-sm: 0 1px 0 rgb(0 0 0 / 0.3);
+  --shadow-md: 0 10px 30px -10px rgb(0 0 0 / 0.6);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-brand: var(--brand);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-device: var(--device);
+  --color-device-soft: var(--device-soft);
+  --color-cloud: var(--cloud);
+  --color-cloud-soft: var(--cloud-soft);
+  --color-review: var(--review);
+  --color-review-soft: var(--review-soft);
+  --color-blocked: var(--blocked);
+  --color-blocked-soft: var(--blocked-soft);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+}
+
+/* ---------- base ---------- */
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--paper);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+}
+::selection {
+  background: color-mix(in srgb, var(--brand) 25%, transparent);
+}
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Entity highlights: color AND a dotted underline (never color alone). */
+.ent {
+  border-radius: 3px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  text-decoration: underline dotted 1.5px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--ink) 45%, transparent);
+}
+.ent-PERSON { background: var(--e-person); }
+.ent-PLACE { background: var(--e-place); }
+.ent-ORG { background: var(--e-org); }
+.ent-DATE { background: var(--e-date); }
+.ent-PHONE, .ent-EMAIL, .ent-URL { background: var(--e-contact); }
+.ent-ID { background: var(--e-id); }
+.ent-off {
+  background: transparent;
+  text-decoration: line-through 1px;
+  text-decoration-color: var(--ink-3);
+}
+
+/* Placeholder tokens like [PERSON_1] */
+.ph {
+  font-family: var(--font-mono);
+  font-size: 0.86em;
+  padding: 0.05em 0.3em;
+  border-radius: 4px;
+  background: var(--cloud-soft);
+  color: var(--cloud);
+  white-space: nowrap;
+}
+.ph-unknown {
+  background: var(--review-soft);
+  color: var(--review);
+}
+.restored {
+  text-decoration: underline 1px;
+  text-decoration-color: color-mix(in srgb, var(--device) 60%, transparent);
+  text-underline-offset: 3px;
+}
+
+/* Textarea + highlight mirror must share exact metrics. */
+.editor-metrics {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  line-height: 1.7;
+  padding: 14px 16px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  tab-size: 2;
+}
+
+/* motion */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes pulse-ring {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, currentColor 40%, transparent); }
+  100% { box-shadow: 0 0 0 8px transparent; }
+}
+@keyframes shimmer {
+  from { background-position: -400px 0; }
+  to { background-position: 400px 0; }
+}
+.rise { animation: rise 260ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+.pulse { animation: pulse-ring 1.4s ease-out infinite; }
+.skeleton {
+  background: linear-gradient(90deg, var(--sunken) 0, var(--line) 50%, var(--sunken) 100%);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s linear infinite;
+  border-radius: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+dialog::backdrop {
+  background: rgb(18 20 22 / 0.45);
+  backdrop-filter: blur(2px);
+}

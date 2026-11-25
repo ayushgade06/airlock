@@ -1,0 +1,130 @@
+{
+  "_notice": "Synthetic. Any resemblance to real persons is coincidental. Gold labels list every identifier exactly as written.",
+  "notes": [
+    {
+      "id": "n01",
+      "text": "Seen 04/02/2026. Anjali Mehta, 29F, works at Infosys Hinjewadi. Neck pain 2 wks after long drives to Lonavala. Mother Usha Mehta has RA. Ph 98765 43210.",
+      "gold": [["04/02/2026", "DATE"], ["Anjali Mehta", "PERSON"], ["Infosys", "ORG"], ["Hinjewadi", "PLACE"], ["Lonavala", "PLACE"], ["Usha Mehta", "PERSON"], ["98765 43210", "PHONE"]]
+    },
+    {
+      "id": "n02",
+      "text": "Pt: Vikram Singh Rathore, 52M, MRN 99231877. Admitted to Ruby Hall Clinic on 3 January 2026 with chest pain. Wife Kiran called from Nashik.",
+      "gold": [["Vikram Singh Rathore", "PERSON"], ["99231877", "ID"], ["Ruby Hall Clinic", "ORG"], ["3 January 2026", "DATE"], ["Kiran", "PERSON"], ["Nashik", "PLACE"]]
+    },
+    {
+      "id": "n03",
+      "text": "Therapy session 7. Client Neha talked about conflict with her manager Rohit at Wipro. Sleeping 5 h. Lives with roommate Sana in Viman Nagar. Next session 14/11/2026.",
+      "gold": [["Neha", "PERSON"], ["Rohit", "PERSON"], ["Wipro", "ORG"], ["Sana", "PERSON"], ["Viman Nagar", "PLACE"], ["14/11/2026", "DATE"]]
+    },
+    {
+      "id": "n04",
+      "text": "Child Aarav Kulkarni (DOB 22/06/2019) brought by father Sameer. Fever 3 days. Attends Vibgyor School, Kharadi. Contact sameer.k@example.com.",
+      "gold": [["Aarav Kulkarni", "PERSON"], ["22/06/2019", "DATE"], ["Sameer", "PERSON"], ["Vibgyor School", "ORG"], ["Kharadi", "PLACE"], ["sameer.k@example.com", "EMAIL"]]
+    },
+    {
+      "id": "n05",
+      "text": "Referral from Dr. Farah Siddiqui, Lilavati Hospital, Mumbai. Patient Joseph D'Souza, 71M, Aadhaar 5521 8890 1123, for cardiac rehab.",
+      "gold": [["Farah Siddiqui", "PERSON"], ["Lilavati Hospital", "ORG"], ["Mumbai", "PLACE"], ["Joseph D'Souza", "PERSON"], ["5521 8890 1123", "ID"]]
+    },
+    {
+      "id": "n06",
+      "text": "Emily Carter, 34F, visited 2026-03-18 from Austin, Texas. Works for Dell. Plantar fasciitis R. Call (512) 555-0187.",
+      "gold": [["Emily Carter", "PERSON"], ["2026-03-18", "DATE"], ["Austin", "PLACE"], ["Texas", "PLACE"], ["Dell", "ORG"], ["(512) 555-0187", "PHONE"]]
+    },
+    {
+      "id": "n07",
+      "text": "Mrs. Sunanda Pawar, 64F, post TKR L (done 10/09/2026 at Deenanath Mangeshkar Hospital). Son Ajit Pawar drives her from Hadapsar. UHID DMH-77812.",
+      "gold": [["Sunanda Pawar", "PERSON"], ["10/09/2026", "DATE"], ["Deenanath Mangeshkar Hospital", "ORG"], ["Ajit Pawar", "PERSON"], ["Hadapsar", "PLACE"], ["DMH-77812", "ID"]]
+    },
+    {
+      "id": "n08",
+      "text": "GP note. Ramesh Iyer 45M diabetic, HbA1c 8.1. Pharmacy: Apollo Pharmacy Aundh. Daughter Divya (+91 99220 11873) manages meds.",
+      "gold": [["Ramesh Iyer", "PERSON"], ["Apollo Pharmacy", "ORG"], ["Aundh", "PLACE"], ["Divya", "PERSON"], ["+91 99220 11873", "PHONE"]]
+    },
+    {
+      "id": "n09",
+      "text": "Oliver Hughes, 58M, from Leeds. Seen 12 May 2026. NHS number 943 476 5919. Shoulder impingement after painting his house on Kirkstall Road.",
+      "gold": [["Oliver Hughes", "PERSON"], ["Leeds", "PLACE"], ["12 May 2026", "DATE"], ["943 476 5919", "ID"], ["Kirkstall Road", "PLACE"]]
+    },
+    {
+      "id": "n10",
+      "text": "Counselling: Meenakshi reports panic attacks at Phoenix Marketcity. Husband Arjun Nair is supportive. Employer TCS gave 2 weeks leave.",
+      "gold": [["Meenakshi", "PERSON"], ["Phoenix Marketcity", "ORG"], ["Arjun Nair", "PERSON"], ["TCS", "ORG"]]
+    },
+    {
+      "id": "n11",
+      "text": "Mr. Harpreet Gill, 39M, truck driver from Ludhiana, PAN BKGPG4471K for insurance claim. LBP with L5 radiculopathy. Seen 08-08-2026.",
+      "gold": [["Harpreet Gill", "PERSON"], ["Ludhiana", "PLACE"], ["BKGPG4471K", "ID"], ["08-08-2026", "DATE"]]
+    },
+    {
+      "id": "n12",
+      "text": "Sports injury: Tanvi Joshi, 19F, state-level kabaddi for Pune Paltan academy. ACL tear R knee on 2 Feb 2026. Coach Mahesh Rane wants RTP plan.",
+      "gold": [["Tanvi Joshi", "PERSON"], ["Pune Paltan", "ORG"], ["2 Feb 2026", "DATE"], ["Mahesh Rane", "PERSON"]]
+    },
+    {
+      "id": "n13",
+      "text": "Home visit at Flat 12, Sai Krupa Society, Kothrud for Shri Govind Deshmukh, 83M, bedbound. Caregiver Lata. Emergency contact 020-2546 7731.",
+      "gold": [["Flat 12, Sai Krupa Society", "PLACE"], ["Kothrud", "PLACE"], ["Govind Deshmukh", "PERSON"], ["Lata", "PERSON"], ["020-2546 7731", "PHONE"]]
+    },
+    {
+      "id": "n14",
+      "text": "Maria Gonzalez, 47F, SSN 512-44-9076, seen at Riverside Clinic, Fresno on March 3, 2026 for migraine follow-up. Email maria.g@example.net.",
+      "gold": [["Maria Gonzalez", "PERSON"], ["512-44-9076", "ID"], ["Riverside Clinic", "ORG"], ["Fresno", "PLACE"], ["March 3, 2026", "DATE"], ["maria.g@example.net", "EMAIL"]]
+    },
+    {
+      "id": "n15",
+      "text": "Post-stroke rehab. Abdul Rahman, 68M, discharged from Sassoon General Hospital 19/10/2026. Grandson Faiz visits daily from Kondhwa.",
+      "gold": [["Abdul Rahman", "PERSON"], ["Sassoon General Hospital", "ORG"], ["19/10/2026", "DATE"], ["Faiz", "PERSON"], ["Kondhwa", "PLACE"]]
+    },
+    {
+      "id": "n16",
+      "text": "Antenatal physio. Pooja Bhosale, 31F, 28 weeks. OB Dr. Kavita Rao at Cloudnine Hospital, Kalyani Nagar. Ph 7020 334 455 for reminders.",
+      "gold": [["Pooja Bhosale", "PERSON"], ["Kavita Rao", "PERSON"], ["Cloudnine Hospital", "ORG"], ["Kalyani Nagar", "PLACE"], ["7020 334 455", "PHONE"]]
+    },
+    {
+      "id": "n17",
+      "text": "Wei Chen, 26M, software engineer at Google Singapore, visiting Pune. Ankle sprain while trekking at Sinhagad on 21/12/2026. Passport E1234567.",
+      "gold": [["Wei Chen", "PERSON"], ["Google", "ORG"], ["Singapore", "PLACE"], ["Pune", "PLACE"], ["Sinhagad", "PLACE"], ["21/12/2026", "DATE"], ["E1234567", "ID"]]
+    },
+    {
+      "id": "n18",
+      "text": "Psych intake: Rhea Kapoor, 23F, student at Symbiosis Law School. Ex-partner Kabir. Lives at 44 Prabhat Road, Pune 411004. Referred by Dr. Nikhil Bhatt.",
+      "gold": [["Rhea Kapoor", "PERSON"], ["Symbiosis Law School", "ORG"], ["Kabir", "PERSON"], ["44 Prabhat Road", "PLACE"], ["Pune", "PLACE"], ["411004", "PLACE"], ["Nikhil Bhatt", "PERSON"]]
+    },
+    {
+      "id": "n19",
+      "text": "Occupational health: Sunil Patil, 50M, forklift operator at Bajaj Auto Chakan plant. Employee ID BA-30981. Injury date 05/07/2026.",
+      "gold": [["Sunil Patil", "PERSON"], ["Bajaj Auto", "ORG"], ["Chakan", "PLACE"], ["BA-30981", "ID"], ["05/07/2026", "DATE"]]
+    },
+    {
+      "id": "n20",
+      "text": "Geriatric review for Kamala Devi, 88F. Daughter-in-law Shalini Verma accompanies. Previously treated at AIIMS Delhi. BP 150/90.",
+      "gold": [["Kamala Devi", "PERSON"], ["Shalini Verma", "PERSON"], ["AIIMS", "ORG"], ["Delhi", "PLACE"]]
+    },
+    {
+      "id": "n21",
+      "text": "Hannah Becker, 41F, from Munich, expat at Siemens Pune. Frozen shoulder. Seen 30.06.2026. Mobile +49 151 2345 6789.",
+      "gold": [["Hannah Becker", "PERSON"], ["Munich", "PLACE"], ["Siemens", "ORG"], ["Pune", "PLACE"], ["30.06.2026", "DATE"], ["+49 151 2345 6789", "PHONE"]]
+    },
+    {
+      "id": "n22",
+      "text": "Paeds: baby of Ritu Sharma, born 01/11/2026 at Motherhood Hospital. Torticollis. Father Ankit works night shifts at Amazon.",
+      "gold": [["Ritu Sharma", "PERSON"], ["01/11/2026", "DATE"], ["Motherhood Hospital", "ORG"], ["Ankit", "PERSON"], ["Amazon", "ORG"]]
+    },
+    {
+      "id": "n23",
+      "text": "Prakash More, 60M, farmer from Baramati. Knee OA bilateral. Insurance No PMJAY-882301. Nephew Santosh brings him monthly.",
+      "gold": [["Prakash More", "PERSON"], ["Baramati", "PLACE"], ["PMJAY-882301", "ID"], ["Santosh", "PERSON"]]
+    },
+    {
+      "id": "n24",
+      "text": "Telehealth with Aisha Khan, 36F, in Hyderabad. Postpartum low back pain. Reports via aisha.khan@example.org. Next call 9 Jan 2027.",
+      "gold": [["Aisha Khan", "PERSON"], ["Hyderabad", "PLACE"], ["aisha.khan@example.org", "EMAIL"], ["9 Jan 2027", "DATE"]]
+    },
+    {
+      "id": "n25",
+      "text": "Discharge summary for Ganesh Shinde, 55M, IP No 2026/4471, Jupiter Hospital Baner. Admitted 11/11/2026, discharged 15/11/2026. Brother Mahesh Shinde 9850012345.",
+      "gold": [["Ganesh Shinde", "PERSON"], ["2026/4471", "ID"], ["Jupiter Hospital", "ORG"], ["Baner", "PLACE"], ["11/11/2026", "DATE"], ["15/11/2026", "DATE"], ["Mahesh Shinde", "PERSON"], ["9850012345", "PHONE"]]
+    }
+  ]
+}
