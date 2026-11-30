@@ -1,0 +1,46 @@
+{
+  "voice": "en-US-AvaMultilingualNeural",
+  "rate": "+2%",
+  "fps": 30,
+  "transition": 18,
+  "note": "Ava ONLY (user requirement). {display|spoken}: captions show display, the voice says spoken. lead/gap/tail are frames. Every claim is sourced in VOICEOVER_SCRIPT.md.",
+  "clicks": [["h2", "cloud"], ["h2", "laptop"]],
+  "ticks": [["w3", "zero"], ["l1", "zero"], ["p2", "ten"], ["p3", "four-oh-one"], ["p5", "seventeen"]],
+  "scenes": [
+    {"id": "hook", "lead": 24, "tail": 16, "lines": [
+      {"id": "h1", "gap": 10, "text": "If you're an independent clinician, AI could write your referral letters in seconds."},
+      {"id": "h2", "gap": 14, "text": "But cloud AI needs your patient's data, and the model on your laptop is too small for the job."},
+      {"id": "h3", "gap": 8, "text": "Airlock splits the work with Firebase AI Logic hybrid inference."},
+      {"id": "h4", "text": "Gemini Nano strips the identifiers on your device. Cloud Gemini writes from placeholders. Then the real names are restored locally."}
+    ]},
+    {"id": "workspace", "reveal": true, "lead": 14, "tail": 14, "lines": [
+      {"id": "w1", "gap": 10, "text": "Here's a synthetic knee referral. This laptop can't run Gemini Nano, so you're seeing the Lite shield: on-device patterns, plus a required human review."},
+      {"id": "w2", "gap": 10, "text": "The patterns missed the suburb, {Kothrud|Koth-rood}, and the employer, Swiftbite. Select each one, redact it, and it becomes a placeholder."},
+      {"id": "w3", "gap": 12, "text": "Before anything is sent, you see exactly what leaves the device. Placeholders only. Zero identifiers."},
+      {"id": "w4", "gap": 8, "text": "Cloud Gemini writes the letter from that redacted text."},
+      {"id": "w5", "text": "The real names come back on the laptop, underlined. And you can always open what the cloud actually saw."}
+    ]},
+    {"id": "ledger", "lead": 14, "tail": 12, "lines": [
+      {"id": "l1", "gap": 8, "text": "Every request that really ran in the cloud leaves a receipt: the exact redacted payload, and identifiers sent, zero."},
+      {"id": "l2", "text": "Firestore rules keep the ledger append-only, and reject any receipt that says otherwise."}
+    ]},
+    {"id": "offline", "lead": 14, "tail": 12, "lines": [
+      {"id": "o1", "gap": 8, "text": "Light tasks, like a patient summary, are routed to Gemini Nano alone, even offline. That needs capable Chrome hardware, so it isn't filmed here."},
+      {"id": "o2", "text": "Offline without Nano, Airlock refuses to run. It keeps your note, and tells you why."}
+    ]},
+    {"id": "decision", "lead": 14, "tail": 14, "lines": [
+      {"id": "d1", "gap": 8, "text": "The on-device model is the bouncer, not the backup."},
+      {"id": "d2", "gap": 10, "text": "{PREFER_ON_DEVICE|Prefer on device} sounds private. But if Nano is missing, it silently falls back to the cloud, with the raw note."},
+      {"id": "d3", "text": "So raw text only goes to {ONLY_ON_DEVICE|only on device}. Redacted text may {PREFER_IN_CLOUD|prefer in cloud}. And every badge comes from the SDK's {inferenceSource|inference source}."}
+    ]},
+    {"id": "proof", "lead": 14, "tail": 12, "lines": [
+      {"id": "p1", "gap": 6, "text": "An egress guard re-checks every payload. Even a phone number re-formatted with a dash is blocked."},
+      {"id": "p2", "gap": 6, "text": "{130|One hundred thirty} unit tests pass, and {10|ten} end-to-end tests pass against the live app."},
+      {"id": "p3", "gap": 6, "text": "App Check is enforced. A request without a token gets a {401|four-oh-one}. Remote Config switches the cloud model without a redeploy."},
+      {"id": "p5", "text": "And the eval is honest. Patterns alone reach {58.5%|fifty-eight and a half percent} recall at {100%|one hundred percent} precision, but find only {17 of 44|seventeen of forty-four} names. Closing that gap is Gemini Nano's job."}
+    ]},
+    {"id": "close", "lead": 16, "tail": 96, "lines": [
+      {"id": "c1", "rate": "-4%", "text": "Airlock. Cloud-grade {AI.|A.I.} Patient identity stays on your machine."}
+    ]}
+  ]
+}

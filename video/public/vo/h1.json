@@ -1,0 +1,74 @@
+{
+ "spoken": "If you're an independent clinician, AI could write your referral letters in seconds.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+2%",
+ "duration": 5.064,
+ "words": [
+  {
+   "t": 0.085791,
+   "d": 0.134791,
+   "w": "If"
+  },
+  {
+   "t": 0.232833,
+   "d": 0.134791,
+   "w": "you're"
+  },
+  {
+   "t": 0.379916,
+   "d": 0.073541,
+   "w": "an"
+  },
+  {
+   "t": 0.514708,
+   "d": 0.514708,
+   "w": "independent"
+  },
+  {
+   "t": 1.041666,
+   "d": 0.539208,
+   "w": "clinician"
+  },
+  {
+   "t": 2.156875,
+   "d": 0.355375,
+   "w": "AI"
+  },
+  {
+   "t": 2.5245,
+   "d": 0.183833,
+   "w": "could"
+  },
+  {
+   "t": 2.720583,
+   "d": 0.232833,
+   "w": "write"
+  },
+  {
+   "t": 2.965666,
+   "d": 0.147041,
+   "w": "your"
+  },
+  {
+   "t": 3.11275,
+   "d": 0.343125,
+   "w": "referral"
+  },
+  {
+   "t": 3.468125,
+   "d": 0.428916,
+   "w": "letters"
+  },
+  {
+   "t": 3.958333,
+   "d": 0.134791,
+   "w": "in"
+  },
+  {
+   "t": 4.105375,
+   "d": 0.61275,
+   "w": "seconds"
+  }
+ ],
+ "hash": "b93d89e5c7"
+}

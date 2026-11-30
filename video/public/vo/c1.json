@@ -1,0 +1,54 @@
+{
+ "spoken": "Airlock. Cloud-grade A.I. Patient identity stays on your machine.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "-4%",
+ "duration": 4.56,
+ "words": [
+  {
+   "t": 0.065125,
+   "d": 0.572916,
+   "w": "Airlock"
+  },
+  {
+   "t": 1.054708,
+   "d": 0.664083,
+   "w": "Cloud-grade"
+  },
+  {
+   "t": 1.848958,
+   "d": 0.325541,
+   "w": "A.I."
+  },
+  {
+   "t": 2.1875,
+   "d": 0.45575,
+   "w": "Patient"
+  },
+  {
+   "t": 2.65625,
+   "d": 0.481791,
+   "w": "identity"
+  },
+  {
+   "t": 3.151041,
+   "d": 0.338541,
+   "w": "stays"
+  },
+  {
+   "t": 3.489583,
+   "d": 0.091166,
+   "w": "on"
+  },
+  {
+   "t": 3.59375,
+   "d": 0.078125,
+   "w": "your"
+  },
+  {
+   "t": 3.684916,
+   "d": 0.481791,
+   "w": "machine"
+  }
+ ],
+ "hash": "a0dda5989b"
+}

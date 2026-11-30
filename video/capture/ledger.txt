@@ -1,0 +1,49 @@
+Skip to content
+Airlock
+Workspace
+Egress ledger
+Eval lab
+How it works
+Online
+Lite shield
+Egress ledger
+
+A receipt for every request that actually ran in the cloud, with the exact text that left this device. Append-only: Firestore rules reject edits, deletes, and any receipt that reports an identifier.
+
+Export JSON
+Cloud requests
+1
+Characters sent
+1,085
+Identifiers redacted
+15
+Identifiers sent
+0
+Referral letter
+11/26/2026, 12:09:44 AM
+gemini-3.5-flash-lite
+1,085 chars · 14 placeholders
+0 identifiers
+
+Exact payload · inferenceSource in_cloud · policy rc-qsrczy · 15 identifiers kept on device
+
+Write a formal referral letter from the treating clinician to the specialist named in the notes (or "Dear Colleague" if none). Include: reason for referral, relevant history, examination findings, current management, and the specific question for the specialist. Keep it under 350 words. Sign off with the treating clinician exactly as referenced in the notes.
+
+Notes:
+"""
+Physio visit [DATE_1]. Patient: [PERSON_1], 34 M, UHID [ID_1], ph [PHONE_1].
+Lives in [PLACE_1], [PLACE_2] [PLACE_3]. Works as a delivery rider for [ORG_1].
+Referred by Dr. [PERSON_2] (physiotherapist, [ORG_2]).
+
+Hx: twisting injury L knee during football 3 weeks ago. Swelling settled, but [PERSON_1] reports giving way on stairs and locking twice this week. No previous knee surgery.
+O/E: mild effusion, medial joint line tenderness, McMurray +ve medially, Lachman firm end-feel, ROM 0-110.
+Mx so far: quads strengthening, ice, Tab Etoricoxib 60 mg OD x 5 days.
+Plan: refer to Dr. [PERSON_3], orthopaedics at [ORG_3], for MRI and opinion re medial meniscus tear. Wife [PERSON_4] ([PHONE_2]) will bring him.
+"""
+
+Synthetic samples only. Airlock assists documentation; it does not provide medical advice. Not a compliance certification: the clinician reviews all output.
+
+App Check verified
+policy rc-qsrczy
+uid ZKgSKe…
+Diagnostics

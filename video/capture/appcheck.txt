@@ -1,0 +1,12 @@
+captured 2026-11-25T18:39:51.894Z
+POST https://firebasevertexai.googleapis.com/v1beta/projects/…/models/gemini-3.5-flash-lite:generateContent
+(X-Firebase-AppCheck header removed)
+HTTP 401
+{
+  "error": {
+    "code": 401,
+    "message": "Firebase App Check token is invalid.",
+    "status": "UNAUTHENTICATED"
+  }
+}
+

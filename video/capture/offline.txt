@@ -1,0 +1,79 @@
+Skip to content
+Airlock
+Workspace
+Egress ledger
+Eval lab
+How it works
+Offline
+Lite shield
+Workspace
+
+Identifiers are found and replaced on this device. The cloud only ever sees placeholders.
+
+History
+01
+INPUT
+6 identifier(s) highlighted by patterns
+Document
+Patient-friendly summary
+Unavailable offline
+Medication list
+Unavailable offline
+Referral letter
+Unavailable offline
+SOAP note
+Unavailable offline
+Synthetic samples:
+Knee: ortho referral
+Low back pain: rough notes
+Ankle sprain: patient summary
+Post-op shoulder: medications
+Visit 25 November 2026. Mrs. Lakshmi Iyer, 67F, MRN 77120345.
+Inversion sprain R ankle yesterday stepping off a bus near Deccan Gymkhana. Able to bear weight with pain. Ottawa rules negative, X-ray not needed.
+Advice: RICE 48 h, ankle pumps, crepe bandage. Tab Paracetamol 500 mg 1-2 tabs up to 4 times daily, max 8 tabs/day.
+Return if unable to walk 4 steps, numbness, or calf pain/swelling. Daughter Kavya Iyer will call on 020-2565 1180 if needed.
+Follow up in 1 week with Dr. Meera Kulkarni.
+
+
+Highlighted text is detected locally as identifying information.
+
+02
+AIRLOCK
+1
+Detect identifiers
+Waiting
+2
+Review
+Waiting
+3
+Route
+Waiting
+
+Plan: You are offline and the on-device model is not ready, so nothing can run. Your text is kept.
+
+4
+Generate
+Waiting
+5
+Restore names
+Waiting
+6
+Log
+Waiting
+Run on this device
+
+Ctrl + Enter · nothing leaves this machine
+
+03
+OUTPUT
+
+Your document appears here
+
+With real names restored on this device. You can always inspect exactly what the cloud saw.
+
+Synthetic samples only. Airlock assists documentation; it does not provide medical advice. Not a compliance certification: the clinician reviews all output.
+
+App Check verified
+policy rc-qsrczy
+uid ZKgSKe…
+Diagnostics

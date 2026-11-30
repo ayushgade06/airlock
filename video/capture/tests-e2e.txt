@@ -1,0 +1,15 @@
+
+Running 10 tests using 1 worker
+
+  ✓   1 e2e\airlock.spec.ts:14:1 › workspace loads with no console errors and live pattern highlights (3.5s)
+  ✓   2 e2e\airlock.spec.ts:21:1 › Lite shield referral: review gate, manual redaction, nothing identifying on the wire, names restored (11.6s)
+  ✓   3 e2e\airlock.spec.ts:72:1 › offline without an on-device model: blocked, input preserved, no request (3.9s)
+  ✓   4 e2e\airlock.spec.ts:82:1 › fresh user: ledger empty state (5.0s)
+  ✓   5 e2e\airlock.spec.ts:87:1 › eval lab: pattern baseline runs locally (4.5s)
+  ✓   6 e2e\airlock.spec.ts:94:3 › mobile 390px has no horizontal scroll: / (5.9s)
+  ✓   7 e2e\airlock.spec.ts:94:3 › mobile 390px has no horizontal scroll: /ledger (8.1s)
+  ✓   8 e2e\airlock.spec.ts:94:3 › mobile 390px has no horizontal scroll: /lab (2.9s)
+  ✓   9 e2e\airlock.spec.ts:94:3 › mobile 390px has no horizontal scroll: /how (2.9s)
+  ✓  10 e2e\airlock.spec.ts:94:3 › mobile 390px has no horizontal scroll: /diag (2.4s)
+
+  10 passed (53.1s)

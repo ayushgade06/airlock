@@ -1,0 +1,163 @@
+Skip to content
+Airlock
+Workspace
+Egress ledger
+Eval lab
+How it works
+Online
+Lite shield
+Workspace
+
+Identifiers are found and replaced on this device. The cloud only ever sees placeholders.
+
+History
+01
+INPUT
+Document
+Patient-friendly summary
+Cloud, redacted
+Medication list
+Cloud, redacted
+Referral letter
+Cloud, redacted
+SOAP note
+Cloud, redacted
+
+Lite shield: pattern detection only. Names, places and organisations may be missed. Select them and redact.
+
+Type for manual redaction
+Person
+Place
+Organisation
+Date
+Phone
+Email
+ID number
+URL / IP
+Redact selection
+Select text, then Ctrl+Shift+R. Click a highlight to exclude it.
+Edit text
+Physio visit 12/03/2026. Patient: Rahul Deshpande, 34 M, UHID PN-448812, ph +91 98201 44321.
+Lives in Kothrud, Pune 411038. Works as a delivery rider for Swiftbite.
+Referred by Dr. Meera Kulkarni (physiotherapist, Kulkarni Physio Clinic).
+
+Hx: twisting injury L knee during football 3 weeks ago. Swelling settled, but Rahul reports giving way on stairs and locking twice this week. No previous knee surgery.
+O/E: mild effusion, medial joint line tenderness, McMurray +ve medially, Lachman firm end-feel, ROM 0-110.
+Mx so far: quads strengthening, ice, Tab Etoricoxib 60 mg OD x 5 days.
+Plan: refer to Dr. Anand Joshi, orthopaedics at Sahyadri Hospital, for MRI and opinion re medial meniscus tear. Wife Sunita Deshpande (9822012345) will bring him.
+
+Highlighted text is detected locally as identifying information.
+
+Will be replaced with placeholders
+
+DATE
+
+12/03/2026
+
+PERSON
+
+Rahul Deshpande
+Meera Kulkarni
+Anand Joshi
+Sunita Deshpande
+
+ID NUMBER
+
+PN-448812
+
+PHONE
+
++91 98201 44321
+9822012345
+
+PLACE
+
+Kothrud
+Pune
+411038
+
+ORGANISATION
+
+Swiftbite
+Kulkarni Physio Clinic
+Sahyadri Hospital
+02
+AIRLOCK
+Detect identifiers
+Patterns, on device
+1 ms
+
+Patterns only (Lite shield)
+
+Review
+Confirmed
+
+14 identifier occurrence(s) will stay on this device
+
+Route
+Redacted → cloud
+
+Long-form writing goes to cloud Gemini, but only after identifiers are replaced on this device.
+
+Generate
+Cloud · gemini-3.5-flash-lite
+14.9 s
+
+Ran in cloud (gemini-3.5-flash-lite) on redacted text
+
+Restore names
+On this device
+2 ms
+
+12 placeholder(s) restored on this device
+
+Log
+Ledger receipt
+
+Ledger receipt + redacted copy saved to Firestore
+
+What leaves this device
+0 identifiers
+Start over with this note
+03
+OUTPUT
+Final
+What the cloud saw
+Integrity
+Copy
+Dear Dr. Anand Joshi,
+
+Re: Rahul Deshpande
+DOB: 34-year-old male
+UHID: PN-448812
+Phone: +91 98201 44321
+Address: Kothrud, Pune 411038
+Occupation: Delivery rider for Swiftbite
+
+Thank you for seeing Rahul Deshpande, who was referred to me by Dr. Meera Kulkarni (physiotherapist, Kulkarni Physio Clinic). He presents for an orthopaedic opinion regarding his left knee following a sports injury.
+
+Reason for Referral:
+Evaluation for a suspected medial meniscus tear, including consideration for an MRI.
+
+Relevant History:
+Rahul Deshpande sustained a twisting injury to his left knee while playing football 3 weeks ago. Although the initial swelling has settled, he reports episodes of the knee giving way on stairs and locking twice this week. He has no previous history of knee surgery. His wife, Sunita Deshpande (9822012345), assists with his transport.
+
+Examination Findings:
+Clinical examination of the left knee reveals a mild effusion and medial joint line tenderness. The McMurray test is positive medially. The Lachman test demonstrates a firm end-feel, and his range of motion is 0 to 110 degrees.
+
+Current Management:
+Current management has included quadriceps strengthening exercises, ice application, and Tab Etoricoxib 60 mg once daily for 5 days.
+
+Specific Question for the Specialist:
+Could you please assess Rahul Deshpande, arrange an appropriate MRI of the left knee, and advise on the management of his suspected medial meniscus tear?
+
+Yours sincerely,
+
+Dr. Meera Kulkarni (physiotherapist, Kulkarni Physio Clinic)
+
+Synthetic samples only. Airlock assists documentation; it does not provide medical advice. Not a compliance certification: the clinician reviews all output.
+
+App Check verified
+policy rc-qsrczy
+uid ZKgSKe…
+Diagnostics

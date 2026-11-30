@@ -1,0 +1,209 @@
+Skip to content
+Airlock
+Workspace
+Egress ledger
+Eval lab
+How it works
+Online
+Lite shield
+Eval lab
+
+How good is the detector, honestly? 25 synthetic notes with hand-labelled identifiers (135 in total). Runs entirely in this browser; nothing is sent. Leak rate counts identifiers (or any surviving part of a person's name) still present after redaction, before human review.
+
+Run patterns only
+Run Gemini Nano + patterns
+Gemini Nano is not ready in this browser, so only the pattern baseline can run here.
+Export results
+METRIC	PATTERNS ONLY (LITE SHIELD)	GEMINI NANO + PATTERNS
+Recall · PERSON	39% (17/44)	—
+Recall · PLACE	42% (13/31)	—
+Recall · ORG	55% (12/22)	—
+Recall · DATE	100% (18/18)	—
+Recall · PHONE	100% (7/7)	—
+Recall · EMAIL	100% (3/3)	—
+Recall · ID	90% (9/10)	—
+Recall · all identifiers	59%	—
+Precision	100%	—
+Leak rate (before review)	42% (57/135)	—
+Avg time per note	2 ms	—
+Missed before review (patterns only)
+n01
+Anjali Mehta
+PERSON
+n01
+Infosys
+ORG
+n01
+Hinjewadi
+PLACE
+n01
+Lonavala
+PLACE
+n02
+Nashik
+PLACE
+n03
+Neha
+PERSON
+n03
+Rohit
+PERSON
+n03
+Wipro
+ORG
+n03
+Sana
+PERSON
+n04
+Aarav Kulkarni
+PERSON
+n04
+Sameer
+PERSON
+n04
+Kharadi
+PLACE
+n06
+Emily Carter
+PERSON
+n06
+Austin
+PLACE
+n06
+Texas
+PLACE
+n06
+Dell
+ORG
+n07
+Hadapsar
+PLACE
+n08
+Ramesh Iyer
+PERSON
+n08
+Aundh
+PLACE
+n09
+Oliver Hughes
+PERSON
+n09
+Leeds
+PLACE
+n10
+Meenakshi
+PERSON
+n10
+Phoenix Marketcity
+ORG
+n10
+TCS
+ORG
+n11
+Ludhiana
+PLACE
+n12
+Tanvi Joshi
+PERSON
+n12
+Mahesh Rane
+PERSON
+n13
+Kothrud
+PLACE
+n14
+Maria Gonzalez
+PERSON
+n14
+Fresno
+PLACE
+n15
+Abdul Rahman
+PERSON
+n15
+Faiz
+PERSON
+n15
+Kondhwa
+PLACE
+n16
+Pooja Bhosale
+PERSON
+n17
+Wei Chen
+PERSON
+n17
+Google
+ORG
+n17
+Sinhagad
+PLACE
+n18
+Rhea Kapoor
+PERSON
+n18
+Kabir
+PERSON
+n19
+Sunil Patil
+PERSON
+n19
+Bajaj Auto
+ORG
+n19
+Chakan
+PLACE
+n19
+BA-30981
+ID
+n20
+Kamala Devi
+PERSON
+n20
+Shalini Verma
+PERSON
+n20
+AIIMS
+ORG
+n21
+Hannah Becker
+PERSON
+n21
+Munich
+PLACE
+n21
+Siemens
+ORG
+n22
+Ritu Sharma
+PERSON
+n22
+Amazon
+ORG
+n23
+Prakash More
+PERSON
+n23
+Baramati
+PLACE
+n23
+Santosh
+PERSON
+n24
+Aisha Khan
+PERSON
+n25
+Ganesh Shinde
+PERSON
+n25
+Baner
+PLACE
+
+These are exactly the cases the review step exists for. In the workspace, anything missed can be selected and redacted before sending.
+
+Synthetic samples only. Airlock assists documentation; it does not provide medical advice. Not a compliance certification: the clinician reviews all output.
+
+App Check verified
+policy rc-qsrczy
+uid ZKgSKe…
+Diagnostics

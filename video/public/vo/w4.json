@@ -1,0 +1,54 @@
+{
+ "spoken": "Cloud Gemini writes the letter from that redacted text.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+2%",
+ "duration": 3.48,
+ "words": [
+  {
+   "t": 0.085791,
+   "d": 0.379875,
+   "w": "Cloud"
+  },
+  {
+   "t": 0.465666,
+   "d": 0.526958,
+   "w": "Gemini"
+  },
+  {
+   "t": 1.004916,
+   "d": 0.330875,
+   "w": "writes"
+  },
+  {
+   "t": 1.348041,
+   "d": 0.098041,
+   "w": "the"
+  },
+  {
+   "t": 1.458333,
+   "d": 0.281875,
+   "w": "letter"
+  },
+  {
+   "t": 1.752458,
+   "d": 0.183833,
+   "w": "from"
+  },
+  {
+   "t": 1.948541,
+   "d": 0.183791,
+   "w": "that"
+  },
+  {
+   "t": 2.132333,
+   "d": 0.477958,
+   "w": "redacted"
+  },
+  {
+   "t": 2.622541,
+   "d": 0.502458,
+   "w": "text"
+  }
+ ],
+ "hash": "281a910642"
+}

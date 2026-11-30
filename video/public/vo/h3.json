@@ -1,0 +1,59 @@
+{
+ "spoken": "Airlock splits the work with Firebase AI Logic hybrid inference.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+2%",
+ "duration": 4.08,
+ "words": [
+  {
+   "t": 0.085791,
+   "d": 0.367666,
+   "w": "Airlock"
+  },
+  {
+   "t": 0.465666,
+   "d": 0.343125,
+   "w": "splits"
+  },
+  {
+   "t": 0.821083,
+   "d": 0.110291,
+   "w": "the"
+  },
+  {
+   "t": 0.943625,
+   "d": 0.281875,
+   "w": "work"
+  },
+  {
+   "t": 1.23775,
+   "d": 0.183833,
+   "w": "with"
+  },
+  {
+   "t": 1.433833,
+   "d": 0.576,
+   "w": "Firebase"
+  },
+  {
+   "t": 2.095583,
+   "d": 0.318625,
+   "w": "AI"
+  },
+  {
+   "t": 2.426458,
+   "d": 0.404416,
+   "w": "Logic"
+  },
+  {
+   "t": 2.830875,
+   "d": 0.318625,
+   "w": "hybrid"
+  },
+  {
+   "t": 3.16175,
+   "d": 0.551458,
+   "w": "inference"
+  }
+ ],
+ "hash": "07b8777d44"
+}

@@ -1,0 +1,2104 @@
+{
+ "fps": 30,
+ "transition": 18,
+ "total": 4741,
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "dur": 779
+  },
+  {
+   "id": "workspace",
+   "from": 761,
+   "dur": 1153
+  },
+  {
+   "id": "ledger",
+   "from": 1896,
+   "dur": 444
+  },
+  {
+   "id": "offline",
+   "from": 2322,
+   "dur": 507
+  },
+  {
+   "id": "decision",
+   "from": 2811,
+   "dur": 658
+  },
+  {
+   "id": "proof",
+   "from": 3451,
+   "dur": 1059
+  },
+  {
+   "id": "close",
+   "from": 4492,
+   "dur": 249
+  }
+ ],
+ "lines": [
+  {
+   "id": "h1",
+   "scene": "hook",
+   "from": 24,
+   "local": 24,
+   "dur": 152,
+   "src": "vo/h1.mp3",
+   "text": "If you're an independent clinician, AI could write your referral letters in seconds.",
+   "phrases": [
+    {
+     "text": "If you're an independent clinician,",
+     "start": 0.086,
+     "end": 2.156
+    },
+    {
+     "text": "AI could write your referral letters in seconds.",
+     "start": 2.157,
+     "end": 4.718
+    }
+   ],
+   "words": [
+    {
+     "w": "If",
+     "f": 3
+    },
+    {
+     "w": "you're",
+     "f": 7
+    },
+    {
+     "w": "an",
+     "f": 11
+    },
+    {
+     "w": "independent",
+     "f": 15
+    },
+    {
+     "w": "clinician",
+     "f": 31
+    },
+    {
+     "w": "AI",
+     "f": 65
+    },
+    {
+     "w": "could",
+     "f": 76
+    },
+    {
+     "w": "write",
+     "f": 82
+    },
+    {
+     "w": "your",
+     "f": 89
+    },
+    {
+     "w": "referral",
+     "f": 93
+    },
+    {
+     "w": "letters",
+     "f": 104
+    },
+    {
+     "w": "in",
+     "f": 119
+    },
+    {
+     "w": "seconds",
+     "f": 123
+    }
+   ]
+  },
+  {
+   "id": "h2",
+   "scene": "hook",
+   "from": 186,
+   "local": 186,
+   "dur": 171,
+   "src": "vo/h2.mp3",
+   "text": "But cloud AI needs your patient's data, and the model on your laptop is too small for the job.",
+   "phrases": [
+    {
+     "text": "But cloud AI needs your patient's data,",
+     "start": 0.086,
+     "end": 2.474
+    },
+    {
+     "text": "and the model on your laptop",
+     "start": 2.475,
+     "end": 3.908
+    },
+    {
+     "text": "is too small for the job.",
+     "start": 3.909,
+     "end": 5.343
+    }
+   ],
+   "words": [
+    {
+     "w": "But",
+     "f": 3
+    },
+    {
+     "w": "cloud",
+     "f": 7
+    },
+    {
+     "w": "AI",
+     "f": 18
+    },
+    {
+     "w": "needs",
+     "f": 29
+    },
+    {
+     "w": "your",
+     "f": 37
+    },
+    {
+     "w": "patient's",
+     "f": 39
+    },
+    {
+     "w": "data",
+     "f": 50
+    },
+    {
+     "w": "and",
+     "f": 74
+    },
+    {
+     "w": "the",
+     "f": 79
+    },
+    {
+     "w": "model",
+     "f": 82
+    },
+    {
+     "w": "on",
+     "f": 93
+    },
+    {
+     "w": "your",
+     "f": 96
+    },
+    {
+     "w": "laptop",
+     "f": 99
+    },
+    {
+     "w": "is",
+     "f": 117
+    },
+    {
+     "w": "too",
+     "f": 124
+    },
+    {
+     "w": "small",
+     "f": 132
+    },
+    {
+     "w": "for",
+     "f": 143
+    },
+    {
+     "w": "the",
+     "f": 147
+    },
+    {
+     "w": "job",
+     "f": 149
+    }
+   ]
+  },
+  {
+   "id": "h3",
+   "scene": "hook",
+   "from": 371,
+   "local": 371,
+   "dur": 123,
+   "src": "vo/h3.mp3",
+   "text": "Airlock splits the work with Firebase AI Logic hybrid inference.",
+   "phrases": [
+    {
+     "text": "Airlock splits the work with",
+     "start": 0.086,
+     "end": 1.433
+    },
+    {
+     "text": "Firebase AI Logic hybrid inference.",
+     "start": 1.434,
+     "end": 3.713
+    }
+   ],
+   "words": [
+    {
+     "w": "Airlock",
+     "f": 3
+    },
+    {
+     "w": "splits",
+     "f": 14
+    },
+    {
+     "w": "the",
+     "f": 25
+    },
+    {
+     "w": "work",
+     "f": 28
+    },
+    {
+     "w": "with",
+     "f": 37
+    },
+    {
+     "w": "Firebase",
+     "f": 43
+    },
+    {
+     "w": "AI",
+     "f": 63
+    },
+    {
+     "w": "Logic",
+     "f": 73
+    },
+    {
+     "w": "hybrid",
+     "f": 85
+    },
+    {
+     "w": "inference",
+     "f": 95
+    }
+   ]
+  },
+  {
+   "id": "h4",
+   "scene": "hook",
+   "from": 502,
+   "local": 502,
+   "dur": 261,
+   "src": "vo/h4.mp3",
+   "text": "Gemini Nano strips the identifiers on your device. Cloud Gemini writes from placeholders. Then the real names are restored locally.",
+   "phrases": [
+    {
+     "text": "Gemini Nano strips the identifiers on your device.",
+     "start": 0.098,
+     "end": 3.3320000000000003
+    },
+    {
+     "text": "Cloud Gemini writes from placeholders.",
+     "start": 3.333,
+     "end": 6.016
+    },
+    {
+     "text": "Then the real names are restored locally.",
+     "start": 6.017,
+     "end": 8.346
+    }
+   ],
+   "words": [
+    {
+     "w": "Gemini",
+     "f": 3
+    },
+    {
+     "w": "Nano",
+     "f": 15
+    },
+    {
+     "w": "strips",
+     "f": 27
+    },
+    {
+     "w": "the",
+     "f": 40
+    },
+    {
+     "w": "identifiers",
+     "f": 43
+    },
+    {
+     "w": "on",
+     "f": 67
+    },
+    {
+     "w": "your",
+     "f": 70
+    },
+    {
+     "w": "device",
+     "f": 73
+    },
+    {
+     "w": "Cloud",
+     "f": 100
+    },
+    {
+     "w": "Gemini",
+     "f": 112
+    },
+    {
+     "w": "writes",
+     "f": 127
+    },
+    {
+     "w": "from",
+     "f": 139
+    },
+    {
+     "w": "placeholders",
+     "f": 144
+    },
+    {
+     "w": "Then",
+     "f": 181
+    },
+    {
+     "w": "the",
+     "f": 186
+    },
+    {
+     "w": "real",
+     "f": 189
+    },
+    {
+     "w": "names",
+     "f": 199
+    },
+    {
+     "w": "are",
+     "f": 211
+    },
+    {
+     "w": "restored",
+     "f": 216
+    },
+    {
+     "w": "locally",
+     "f": 233
+    }
+   ]
+  },
+  {
+   "id": "w1",
+   "scene": "workspace",
+   "from": 775,
+   "local": 14,
+   "dur": 291,
+   "src": "vo/w1.mp3",
+   "text": "Here's a synthetic knee referral. This laptop can't run Gemini Nano, so you're seeing the Lite shield: on-device patterns, plus a required human review.",
+   "phrases": [
+    {
+     "text": "Here's a synthetic knee referral.",
+     "start": 0.11,
+     "end": 2.217
+    },
+    {
+     "text": "This laptop can't run Gemini Nano,",
+     "start": 2.218,
+     "end": 4.5329999999999995
+    },
+    {
+     "text": "so you're seeing the Lite shield:",
+     "start": 4.534,
+     "end": 6.4079999999999995
+    },
+    {
+     "text": "on-device patterns, plus a required human review.",
+     "start": 6.409,
+     "end": 9.301
+    }
+   ],
+   "words": [
+    {
+     "w": "Here's",
+     "f": 3
+    },
+    {
+     "w": "a",
+     "f": 12
+    },
+    {
+     "w": "synthetic",
+     "f": 15
+    },
+    {
+     "w": "knee",
+     "f": 32
+    },
+    {
+     "w": "referral",
+     "f": 38
+    },
+    {
+     "w": "This",
+     "f": 67
+    },
+    {
+     "w": "laptop",
+     "f": 72
+    },
+    {
+     "w": "can't",
+     "f": 89
+    },
+    {
+     "w": "run",
+     "f": 96
+    },
+    {
+     "w": "Gemini",
+     "f": 102
+    },
+    {
+     "w": "Nano",
+     "f": 112
+    },
+    {
+     "w": "so",
+     "f": 136
+    },
+    {
+     "w": "you're",
+     "f": 139
+    },
+    {
+     "w": "seeing",
+     "f": 143
+    },
+    {
+     "w": "the",
+     "f": 152
+    },
+    {
+     "w": "Lite",
+     "f": 154
+    },
+    {
+     "w": "shield",
+     "f": 162
+    },
+    {
+     "w": "on-device",
+     "f": 192
+    },
+    {
+     "w": "patterns",
+     "f": 206
+    },
+    {
+     "w": "plus",
+     "f": 229
+    },
+    {
+     "w": "a",
+     "f": 240
+    },
+    {
+     "w": "required",
+     "f": 241
+    },
+    {
+     "w": "human",
+     "f": 256
+    },
+    {
+     "w": "review",
+     "f": 265
+    }
+   ]
+  },
+  {
+   "id": "w2",
+   "scene": "workspace",
+   "from": 1076,
+   "local": 315,
+   "dur": 278,
+   "src": "vo/w2.mp3",
+   "text": "The patterns missed the suburb, Kothrud, and the employer, Swiftbite. Select each one, redact it, and it becomes a placeholder.",
+   "phrases": [
+    {
+     "text": "The patterns missed the suburb, Kothrud,",
+     "start": 0.098,
+     "end": 2.609
+    },
+    {
+     "text": "and the employer, Swiftbite.",
+     "start": 2.61,
+     "end": 4.630999999999999
+    },
+    {
+     "text": "Select each one, redact it,",
+     "start": 4.632,
+     "end": 7.303
+    },
+    {
+     "text": "and it becomes a placeholder.",
+     "start": 7.304,
+     "end": 8.885
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "f": 3
+    },
+    {
+     "w": "patterns",
+     "f": 5
+    },
+    {
+     "w": "missed",
+     "f": 21
+    },
+    {
+     "w": "the",
+     "f": 28
+    },
+    {
+     "w": "suburb",
+     "f": 31
+    },
+    {
+     "w": "Koth-rood",
+     "f": 51
+    },
+    {
+     "w": "and",
+     "f": 78
+    },
+    {
+     "w": "the",
+     "f": 82
+    },
+    {
+     "w": "employer",
+     "f": 83
+    },
+    {
+     "w": "Swiftbite",
+     "f": 108
+    },
+    {
+     "w": "Select",
+     "f": 139
+    },
+    {
+     "w": "each",
+     "f": 156
+    },
+    {
+     "w": "one",
+     "f": 163
+    },
+    {
+     "w": "redact",
+     "f": 189
+    },
+    {
+     "w": "it",
+     "f": 201
+    },
+    {
+     "w": "and",
+     "f": 219
+    },
+    {
+     "w": "it",
+     "f": 230
+    },
+    {
+     "w": "becomes",
+     "f": 232
+    },
+    {
+     "w": "a",
+     "f": 243
+    },
+    {
+     "w": "placeholder",
+     "f": 246
+    }
+   ]
+  },
+  {
+   "id": "w3",
+   "scene": "workspace",
+   "from": 1364,
+   "local": 603,
+   "dur": 232,
+   "src": "vo/w3.mp3",
+   "text": "Before anything is sent, you see exactly what leaves the device. Placeholders only. Zero identifiers.",
+   "phrases": [
+    {
+     "text": "Before anything is sent,",
+     "start": 0.074,
+     "end": 1.629
+    },
+    {
+     "text": "you see exactly what leaves the device.",
+     "start": 1.63,
+     "end": 4.178
+    },
+    {
+     "text": "Placeholders only.",
+     "start": 4.179,
+     "end": 5.819999999999999
+    },
+    {
+     "text": "Zero identifiers.",
+     "start": 5.821,
+     "end": 7.39
+    }
+   ],
+   "words": [
+    {
+     "w": "Before",
+     "f": 2
+    },
+    {
+     "w": "anything",
+     "f": 15
+    },
+    {
+     "w": "is",
+     "f": 27
+    },
+    {
+     "w": "sent",
+     "f": 30
+    },
+    {
+     "w": "you",
+     "f": 49
+    },
+    {
+     "w": "see",
+     "f": 53
+    },
+    {
+     "w": "exactly",
+     "f": 60
+    },
+    {
+     "w": "what",
+     "f": 78
+    },
+    {
+     "w": "leaves",
+     "f": 84
+    },
+    {
+     "w": "the",
+     "f": 92
+    },
+    {
+     "w": "device",
+     "f": 95
+    },
+    {
+     "w": "Placeholders",
+     "f": 125
+    },
+    {
+     "w": "only",
+     "f": 148
+    },
+    {
+     "w": "Zero",
+     "f": 175
+    },
+    {
+     "w": "identifiers",
+     "f": 193
+    }
+   ]
+  },
+  {
+   "id": "w4",
+   "scene": "workspace",
+   "from": 1608,
+   "local": 847,
+   "dur": 105,
+   "src": "vo/w4.mp3",
+   "text": "Cloud Gemini writes the letter from that redacted text.",
+   "phrases": [
+    {
+     "text": "Cloud Gemini writes the letter",
+     "start": 0.086,
+     "end": 1.7510000000000001
+    },
+    {
+     "text": "from that redacted text.",
+     "start": 1.752,
+     "end": 3.125
+    }
+   ],
+   "words": [
+    {
+     "w": "Cloud",
+     "f": 3
+    },
+    {
+     "w": "Gemini",
+     "f": 14
+    },
+    {
+     "w": "writes",
+     "f": 30
+    },
+    {
+     "w": "the",
+     "f": 40
+    },
+    {
+     "w": "letter",
+     "f": 44
+    },
+    {
+     "w": "from",
+     "f": 53
+    },
+    {
+     "w": "that",
+     "f": 58
+    },
+    {
+     "w": "redacted",
+     "f": 64
+    },
+    {
+     "w": "text",
+     "f": 79
+    }
+   ]
+  },
+  {
+   "id": "w5",
+   "scene": "workspace",
+   "from": 1721,
+   "local": 960,
+   "dur": 179,
+   "src": "vo/w5.mp3",
+   "text": "The real names come back on the laptop, underlined. And you can always open what the cloud actually saw.",
+   "phrases": [
+    {
+     "text": "The real names come back on the laptop, underlined.",
+     "start": 0.086,
+     "end": 3.063
+    },
+    {
+     "text": "And you can always open what the cloud actually saw.",
+     "start": 3.064,
+     "end": 5.588
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "f": 3
+    },
+    {
+     "w": "real",
+     "f": 5
+    },
+    {
+     "w": "names",
+     "f": 15
+    },
+    {
+     "w": "come",
+     "f": 23
+    },
+    {
+     "w": "back",
+     "f": 28
+    },
+    {
+     "w": "on",
+     "f": 37
+    },
+    {
+     "w": "the",
+     "f": 39
+    },
+    {
+     "w": "laptop",
+     "f": 42
+    },
+    {
+     "w": "underlined",
+     "f": 59
+    },
+    {
+     "w": "And",
+     "f": 92
+    },
+    {
+     "w": "you",
+     "f": 96
+    },
+    {
+     "w": "can",
+     "f": 99
+    },
+    {
+     "w": "always",
+     "f": 103
+    },
+    {
+     "w": "open",
+     "f": 114
+    },
+    {
+     "w": "what",
+     "f": 123
+    },
+    {
+     "w": "the",
+     "f": 127
+    },
+    {
+     "w": "cloud",
+     "f": 129
+    },
+    {
+     "w": "actually",
+     "f": 143
+    },
+    {
+     "w": "saw",
+     "f": 154
+    }
+   ]
+  },
+  {
+   "id": "l1",
+   "scene": "ledger",
+   "from": 1910,
+   "local": 14,
+   "dur": 239,
+   "src": "vo/l1.mp3",
+   "text": "Every request that really ran in the cloud leaves a receipt: the exact redacted payload, and identifiers sent, zero.",
+   "phrases": [
+    {
+     "text": "Every request that really ran in",
+     "start": 0.074,
+     "end": 1.8370000000000002
+    },
+    {
+     "text": "the cloud leaves a receipt:",
+     "start": 1.838,
+     "end": 3.7
+    },
+    {
+     "text": "the exact redacted payload, and identifiers sent,",
+     "start": 3.701,
+     "end": 7.069999999999999
+    },
+    {
+     "text": "zero.",
+     "start": 7.071,
+     "end": 7.586
+    }
+   ],
+   "words": [
+    {
+     "w": "Every",
+     "f": 2
+    },
+    {
+     "w": "request",
+     "f": 10
+    },
+    {
+     "w": "that",
+     "f": 25
+    },
+    {
+     "w": "really",
+     "f": 33
+    },
+    {
+     "w": "ran",
+     "f": 43
+    },
+    {
+     "w": "in",
+     "f": 53
+    },
+    {
+     "w": "the",
+     "f": 55
+    },
+    {
+     "w": "cloud",
+     "f": 58
+    },
+    {
+     "w": "leaves",
+     "f": 72
+    },
+    {
+     "w": "a",
+     "f": 80
+    },
+    {
+     "w": "receipt",
+     "f": 81
+    },
+    {
+     "w": "the",
+     "f": 111
+    },
+    {
+     "w": "exact",
+     "f": 113
+    },
+    {
+     "w": "redacted",
+     "f": 125
+    },
+    {
+     "w": "payload",
+     "f": 139
+    },
+    {
+     "w": "and",
+     "f": 160
+    },
+    {
+     "w": "identifiers",
+     "f": 168
+    },
+    {
+     "w": "sent",
+     "f": 188
+    },
+    {
+     "w": "zero",
+     "f": 212
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "scene": "ledger",
+   "from": 2157,
+   "local": 261,
+   "dur": 171,
+   "src": "vo/l2.mp3",
+   "text": "Firestore rules keep the ledger append-only, and reject any receipt that says otherwise.",
+   "phrases": [
+    {
+     "text": "Firestore rules keep the ledger append-only,",
+     "start": 0.172,
+     "end": 2.903
+    },
+    {
+     "text": "and reject any receipt that says otherwise.",
+     "start": 2.904,
+     "end": 5.319
+    }
+   ],
+   "words": [
+    {
+     "w": "Firestore",
+     "f": 5
+    },
+    {
+     "w": "rules",
+     "f": 22
+    },
+    {
+     "w": "keep",
+     "f": 33
+    },
+    {
+     "w": "the",
+     "f": 40
+    },
+    {
+     "w": "ledger",
+     "f": 43
+    },
+    {
+     "w": "append-only",
+     "f": 54
+    },
+    {
+     "w": "and",
+     "f": 87
+    },
+    {
+     "w": "reject",
+     "f": 93
+    },
+    {
+     "w": "any",
+     "f": 105
+    },
+    {
+     "w": "receipt",
+     "f": 110
+    },
+    {
+     "w": "that",
+     "f": 129
+    },
+    {
+     "w": "says",
+     "f": 133
+    },
+    {
+     "w": "otherwise",
+     "f": 140
+    }
+   ]
+  },
+  {
+   "id": "o1",
+   "scene": "offline",
+   "from": 2336,
+   "local": 14,
+   "dur": 290,
+   "src": "vo/o1.mp3",
+   "text": "Light tasks, like a patient summary, are routed to Gemini Nano alone, even offline. That needs capable Chrome hardware, so it isn't filmed here.",
+   "phrases": [
+    {
+     "text": "Light tasks, like a patient summary,",
+     "start": 0.074,
+     "end": 2.193
+    },
+    {
+     "text": "are routed to Gemini Nano alone, even offline.",
+     "start": 2.194,
+     "end": 5.893999999999999
+    },
+    {
+     "text": "That needs capable Chrome hardware,",
+     "start": 5.895,
+     "end": 8.100000000000001
+    },
+    {
+     "text": "so it isn't filmed here.",
+     "start": 8.101,
+     "end": 9.289
+    }
+   ],
+   "words": [
+    {
+     "w": "Light",
+     "f": 2
+    },
+    {
+     "w": "tasks",
+     "f": 10
+    },
+    {
+     "w": "like",
+     "f": 26
+    },
+    {
+     "w": "a",
+     "f": 30
+    },
+    {
+     "w": "patient",
+     "f": 32
+    },
+    {
+     "w": "summary",
+     "f": 44
+    },
+    {
+     "w": "are",
+     "f": 66
+    },
+    {
+     "w": "routed",
+     "f": 73
+    },
+    {
+     "w": "to",
+     "f": 84
+    },
+    {
+     "w": "Gemini",
+     "f": 87
+    },
+    {
+     "w": "Nano",
+     "f": 100
+    },
+    {
+     "w": "alone",
+     "f": 113
+    },
+    {
+     "w": "even",
+     "f": 142
+    },
+    {
+     "w": "offline",
+     "f": 149
+    },
+    {
+     "w": "That",
+     "f": 177
+    },
+    {
+     "w": "needs",
+     "f": 182
+    },
+    {
+     "w": "capable",
+     "f": 193
+    },
+    {
+     "w": "Chrome",
+     "f": 207
+    },
+    {
+     "w": "hardware",
+     "f": 215
+    },
+    {
+     "w": "so",
+     "f": 243
+    },
+    {
+     "w": "it",
+     "f": 250
+    },
+    {
+     "w": "isn't",
+     "f": 253
+    },
+    {
+     "w": "filmed",
+     "f": 259
+    },
+    {
+     "w": "here",
+     "f": 267
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "scene": "offline",
+   "from": 2634,
+   "local": 312,
+   "dur": 183,
+   "src": "vo/o2.mp3",
+   "text": "Offline without Nano, Airlock refuses to run. It keeps your note, and tells you why.",
+   "phrases": [
+    {
+     "text": "Offline without Nano, Airlock refuses to run.",
+     "start": 0.086,
+     "end": 3.737
+    },
+    {
+     "text": "It keeps your note, and tells you why.",
+     "start": 3.738,
+     "end": 5.735
+    }
+   ],
+   "words": [
+    {
+     "w": "Offline",
+     "f": 3
+    },
+    {
+     "w": "without",
+     "f": 19
+    },
+    {
+     "w": "Nano",
+     "f": 29
+    },
+    {
+     "w": "Airlock",
+     "f": 61
+    },
+    {
+     "w": "refuses",
+     "f": 74
+    },
+    {
+     "w": "to",
+     "f": 87
+    },
+    {
+     "w": "run",
+     "f": 90
+    },
+    {
+     "w": "It",
+     "f": 112
+    },
+    {
+     "w": "keeps",
+     "f": 115
+    },
+    {
+     "w": "your",
+     "f": 124
+    },
+    {
+     "w": "note",
+     "f": 127
+    },
+    {
+     "w": "and",
+     "f": 142
+    },
+    {
+     "w": "tells",
+     "f": 147
+    },
+    {
+     "w": "you",
+     "f": 156
+    },
+    {
+     "w": "why",
+     "f": 160
+    }
+   ]
+  },
+  {
+   "id": "d1",
+   "scene": "decision",
+   "from": 2825,
+   "local": 14,
+   "dur": 101,
+   "src": "vo/d1.mp3",
+   "text": "The on-device model is the bouncer, not the backup.",
+   "phrases": [
+    {
+     "text": "The on-device model is the bouncer, not the backup.",
+     "start": 0.074,
+     "end": 3.002
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "f": 2
+    },
+    {
+     "w": "on-device",
+     "f": 6
+    },
+    {
+     "w": "model",
+     "f": 22
+    },
+    {
+     "w": "is",
+     "f": 32
+    },
+    {
+     "w": "the",
+     "f": 37
+    },
+    {
+     "w": "bouncer",
+     "f": 40
+    },
+    {
+     "w": "not",
+     "f": 68
+    },
+    {
+     "w": "the",
+     "f": 73
+    },
+    {
+     "w": "backup",
+     "f": 75
+    }
+   ]
+  },
+  {
+   "id": "d2",
+   "scene": "decision",
+   "from": 2934,
+   "local": 123,
+   "dur": 232,
+   "src": "vo/d2.mp3",
+   "text": "PREFER_ON_DEVICE sounds private. But if Nano is missing, it silently falls back to the cloud, with the raw note.",
+   "phrases": [
+    {
+     "text": "PREFER_ON_DEVICE sounds private.",
+     "start": 0.086,
+     "end": 2.585
+    },
+    {
+     "text": "But if Nano is missing,",
+     "start": 2.586,
+     "end": 4.385999999999999
+    },
+    {
+     "text": "it silently falls back to the cloud,",
+     "start": 4.387,
+     "end": 6.444999999999999
+    },
+    {
+     "text": "with the raw note.",
+     "start": 6.446,
+     "end": 7.39
+    }
+   ],
+   "words": [
+    {
+     "w": "Prefer",
+     "f": 3
+    },
+    {
+     "w": "on",
+     "f": 17
+    },
+    {
+     "w": "device",
+     "f": 21
+    },
+    {
+     "w": "sounds",
+     "f": 40
+    },
+    {
+     "w": "private",
+     "f": 51
+    },
+    {
+     "w": "But",
+     "f": 78
+    },
+    {
+     "w": "if",
+     "f": 82
+    },
+    {
+     "w": "Nano",
+     "f": 86
+    },
+    {
+     "w": "is",
+     "f": 101
+    },
+    {
+     "w": "missing",
+     "f": 106
+    },
+    {
+     "w": "it",
+     "f": 132
+    },
+    {
+     "w": "silently",
+     "f": 134
+    },
+    {
+     "w": "falls",
+     "f": 150
+    },
+    {
+     "w": "back",
+     "f": 160
+    },
+    {
+     "w": "to",
+     "f": 168
+    },
+    {
+     "w": "the",
+     "f": 171
+    },
+    {
+     "w": "cloud",
+     "f": 174
+    },
+    {
+     "w": "with",
+     "f": 193
+    },
+    {
+     "w": "the",
+     "f": 197
+    },
+    {
+     "w": "raw",
+     "f": 202
+    },
+    {
+     "w": "note",
+     "f": 209
+    }
+   ]
+  },
+  {
+   "id": "d3",
+   "scene": "decision",
+   "from": 3176,
+   "local": 365,
+   "dur": 279,
+   "src": "vo/d3.mp3",
+   "text": "So raw text only goes to ONLY_ON_DEVICE. Redacted text may PREFER_IN_CLOUD. And every badge comes from the SDK's inferenceSource.",
+   "phrases": [
+    {
+     "text": "So raw text only goes to ONLY_ON_DEVICE.",
+     "start": 0.086,
+     "end": 3.2350000000000003
+    },
+    {
+     "text": "Redacted text may PREFER_IN_CLOUD.",
+     "start": 3.236,
+     "end": 5.795999999999999
+    },
+    {
+     "text": "And every badge comes",
+     "start": 5.797,
+     "end": 7.058
+    },
+    {
+     "text": "from the SDK's inferenceSource.",
+     "start": 7.059,
+     "end": 8.971
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "f": 3
+    },
+    {
+     "w": "raw",
+     "f": 11
+    },
+    {
+     "w": "text",
+     "f": 21
+    },
+    {
+     "w": "only",
+     "f": 36
+    },
+    {
+     "w": "goes",
+     "f": 43
+    },
+    {
+     "w": "to",
+     "f": 52
+    },
+    {
+     "w": "only",
+     "f": 56
+    },
+    {
+     "w": "on",
+     "f": 65
+    },
+    {
+     "w": "device",
+     "f": 69
+    },
+    {
+     "w": "Redacted",
+     "f": 97
+    },
+    {
+     "w": "text",
+     "f": 112
+    },
+    {
+     "w": "may",
+     "f": 125
+    },
+    {
+     "w": "prefer",
+     "f": 130
+    },
+    {
+     "w": "in",
+     "f": 143
+    },
+    {
+     "w": "cloud",
+     "f": 147
+    },
+    {
+     "w": "And",
+     "f": 174
+    },
+    {
+     "w": "every",
+     "f": 183
+    },
+    {
+     "w": "badge",
+     "f": 191
+    },
+    {
+     "w": "comes",
+     "f": 201
+    },
+    {
+     "w": "from",
+     "f": 212
+    },
+    {
+     "w": "the",
+     "f": 217
+    },
+    {
+     "w": "SDK's",
+     "f": 219
+    },
+    {
+     "w": "inference",
+     "f": 243
+    },
+    {
+     "w": "source",
+     "f": 255
+    }
+   ]
+  },
+  {
+   "id": "p1",
+   "scene": "proof",
+   "from": 3465,
+   "local": 14,
+   "dur": 195,
+   "src": "vo/p1.mp3",
+   "text": "An egress guard re-checks every payload. Even a phone number re-formatted with a dash is blocked.",
+   "phrases": [
+    {
+     "text": "An egress guard re-checks every payload.",
+     "start": 0.086,
+     "end": 3.0140000000000002
+    },
+    {
+     "text": "Even a phone number re-formatted",
+     "start": 3.015,
+     "end": 4.8149999999999995
+    },
+    {
+     "text": "with a dash is blocked.",
+     "start": 4.816,
+     "end": 6.127
+    }
+   ],
+   "words": [
+    {
+     "w": "An",
+     "f": 3
+    },
+    {
+     "w": "egress",
+     "f": 10
+    },
+    {
+     "w": "guard",
+     "f": 22
+    },
+    {
+     "w": "re-checks",
+     "f": 33
+    },
+    {
+     "w": "every",
+     "f": 53
+    },
+    {
+     "w": "payload",
+     "f": 62
+    },
+    {
+     "w": "Even",
+     "f": 90
+    },
+    {
+     "w": "a",
+     "f": 97
+    },
+    {
+     "w": "phone",
+     "f": 99
+    },
+    {
+     "w": "number",
+     "f": 111
+    },
+    {
+     "w": "re-formatted",
+     "f": 118
+    },
+    {
+     "w": "with",
+     "f": 144
+    },
+    {
+     "w": "a",
+     "f": 149
+    },
+    {
+     "w": "dash",
+     "f": 152
+    },
+    {
+     "w": "is",
+     "f": 167
+    },
+    {
+     "w": "blocked",
+     "f": 171
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "scene": "proof",
+   "from": 3666,
+   "local": 215,
+   "dur": 168,
+   "src": "vo/p2.mp3",
+   "text": "130 unit tests pass, and 10 end-to-end tests pass against the live app.",
+   "phrases": [
+    {
+     "text": "130 unit tests pass,",
+     "start": 0.074,
+     "end": 2.0820000000000003
+    },
+    {
+     "text": "and 10 end-to-end tests pass against the live app.",
+     "start": 2.083,
+     "end": 5.233
+    }
+   ],
+   "words": [
+    {
+     "w": "One",
+     "f": 2
+    },
+    {
+     "w": "hundred",
+     "f": 7
+    },
+    {
+     "w": "thirty",
+     "f": 18
+    },
+    {
+     "w": "unit",
+     "f": 26
+    },
+    {
+     "w": "tests",
+     "f": 33
+    },
+    {
+     "w": "pass",
+     "f": 42
+    },
+    {
+     "w": "and",
+     "f": 62
+    },
+    {
+     "w": "ten",
+     "f": 73
+    },
+    {
+     "w": "end-to-end",
+     "f": 88
+    },
+    {
+     "w": "tests",
+     "f": 104
+    },
+    {
+     "w": "pass",
+     "f": 115
+    },
+    {
+     "w": "against",
+     "f": 129
+    },
+    {
+     "w": "the",
+     "f": 136
+    },
+    {
+     "w": "live",
+     "f": 139
+    },
+    {
+     "w": "app.",
+     "f": 148
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "scene": "proof",
+   "from": 3840,
+   "local": 389,
+   "dur": 248,
+   "src": "vo/p3.mp3",
+   "text": "App Check is enforced. A request without a token gets a 401. Remote Config switches the cloud model without a redeploy.",
+   "phrases": [
+    {
+     "text": "App Check is enforced.",
+     "start": 0.086,
+     "end": 1.739
+    },
+    {
+     "text": "A request without a token gets a 401.",
+     "start": 1.74,
+     "end": 4.521
+    },
+    {
+     "text": "Remote Config switches the cloud",
+     "start": 4.522,
+     "end": 6.3469999999999995
+    },
+    {
+     "text": "model without a redeploy.",
+     "start": 6.348,
+     "end": 7.904
+    }
+   ],
+   "words": [
+    {
+     "w": "App",
+     "f": 3
+    },
+    {
+     "w": "Check",
+     "f": 10
+    },
+    {
+     "w": "is",
+     "f": 18
+    },
+    {
+     "w": "enforced",
+     "f": 21
+    },
+    {
+     "w": "A",
+     "f": 52
+    },
+    {
+     "w": "request",
+     "f": 54
+    },
+    {
+     "w": "without",
+     "f": 73
+    },
+    {
+     "w": "a",
+     "f": 83
+    },
+    {
+     "w": "token",
+     "f": 84
+    },
+    {
+     "w": "gets",
+     "f": 99
+    },
+    {
+     "w": "a",
+     "f": 105
+    },
+    {
+     "w": "four-oh-one",
+     "f": 107
+    },
+    {
+     "w": "Remote",
+     "f": 136
+    },
+    {
+     "w": "Config",
+     "f": 147
+    },
+    {
+     "w": "switches",
+     "f": 161
+    },
+    {
+     "w": "the",
+     "f": 176
+    },
+    {
+     "w": "cloud",
+     "f": 179
+    },
+    {
+     "w": "model",
+     "f": 190
+    },
+    {
+     "w": "without",
+     "f": 205
+    },
+    {
+     "w": "a",
+     "f": 214
+    },
+    {
+     "w": "redeploy",
+     "f": 215
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "scene": "proof",
+   "from": 4094,
+   "local": 643,
+   "dur": 404,
+   "src": "vo/p5.mp3",
+   "text": "And the eval is honest. Patterns alone reach 58.5% recall at 100% precision, but find only 17 of 44 names. Closing that gap is Gemini Nano's job.",
+   "phrases": [
+    {
+     "text": "And the eval is honest.",
+     "start": 0.086,
+     "end": 2.0700000000000003
+    },
+    {
+     "text": "Patterns alone reach 58.5% recall at 100% precision,",
+     "start": 2.071,
+     "end": 7.106999999999999
+    },
+    {
+     "text": "but find only 17 of 44 names.",
+     "start": 7.108,
+     "end": 10.526
+    },
+    {
+     "text": "Closing that gap is Gemini Nano's job.",
+     "start": 10.527,
+     "end": 13.088
+    }
+   ],
+   "words": [
+    {
+     "w": "And",
+     "f": 3
+    },
+    {
+     "w": "the",
+     "f": 6
+    },
+    {
+     "w": "eval",
+     "f": 8
+    },
+    {
+     "w": "is",
+     "f": 27
+    },
+    {
+     "w": "honest",
+     "f": 33
+    },
+    {
+     "w": "Patterns",
+     "f": 62
+    },
+    {
+     "w": "alone",
+     "f": 74
+    },
+    {
+     "w": "reach",
+     "f": 89
+    },
+    {
+     "w": "fifty-eight",
+     "f": 97
+    },
+    {
+     "w": "and",
+     "f": 116
+    },
+    {
+     "w": "a",
+     "f": 119
+    },
+    {
+     "w": "half",
+     "f": 120
+    },
+    {
+     "w": "percent",
+     "f": 131
+    },
+    {
+     "w": "recall",
+     "f": 141
+    },
+    {
+     "w": "at",
+     "f": 158
+    },
+    {
+     "w": "one",
+     "f": 162
+    },
+    {
+     "w": "hundred",
+     "f": 168
+    },
+    {
+     "w": "percent",
+     "f": 176
+    },
+    {
+     "w": "precision",
+     "f": 186
+    },
+    {
+     "w": "but",
+     "f": 213
+    },
+    {
+     "w": "find",
+     "f": 219
+    },
+    {
+     "w": "only",
+     "f": 233
+    },
+    {
+     "w": "seventeen",
+     "f": 242
+    },
+    {
+     "w": "of",
+     "f": 265
+    },
+    {
+     "w": "forty-four",
+     "f": 269
+    },
+    {
+     "w": "names",
+     "f": 287
+    },
+    {
+     "w": "Closing",
+     "f": 316
+    },
+    {
+     "w": "that",
+     "f": 328
+    },
+    {
+     "w": "gap",
+     "f": 333
+    },
+    {
+     "w": "is",
+     "f": 346
+    },
+    {
+     "w": "Gemini",
+     "f": 353
+    },
+    {
+     "w": "Nano's",
+     "f": 366
+    },
+    {
+     "w": "job",
+     "f": 381
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "scene": "close",
+   "from": 4508,
+   "local": 16,
+   "dur": 137,
+   "src": "vo/c1.mp3",
+   "text": "Airlock. Cloud-grade AI. Patient identity stays on your machine.",
+   "phrases": [
+    {
+     "text": "Airlock.",
+     "start": 0.065,
+     "end": 1.054
+    },
+    {
+     "text": "Cloud-grade AI.",
+     "start": 1.055,
+     "end": 2.1870000000000003
+    },
+    {
+     "text": "Patient identity stays on your machine.",
+     "start": 2.188,
+     "end": 4.167
+    }
+   ],
+   "words": [
+    {
+     "w": "Airlock",
+     "f": 2
+    },
+    {
+     "w": "Cloud-grade",
+     "f": 32
+    },
+    {
+     "w": "A.I.",
+     "f": 55
+    },
+    {
+     "w": "Patient",
+     "f": 66
+    },
+    {
+     "w": "identity",
+     "f": 80
+    },
+    {
+     "w": "stays",
+     "f": 95
+    },
+    {
+     "w": "on",
+     "f": 105
+    },
+    {
+     "w": "your",
+     "f": 108
+    },
+    {
+     "w": "machine",
+     "f": 111
+    }
+   ]
+  }
+ ]
+}

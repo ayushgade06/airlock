@@ -1,0 +1,74 @@
+{
+ "spoken": "Firestore rules keep the ledger append-only, and reject any receipt that says otherwise.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+2%",
+ "duration": 5.688,
+ "words": [
+  {
+   "t": 0.171583,
+   "d": 0.551458,
+   "w": "Firestore"
+  },
+  {
+   "t": 0.735291,
+   "d": 0.355375,
+   "w": "rules"
+  },
+  {
+   "t": 1.090666,
+   "d": 0.220583,
+   "w": "keep"
+  },
+  {
+   "t": 1.323541,
+   "d": 0.110291,
+   "w": "the"
+  },
+  {
+   "t": 1.446083,
+   "d": 0.355375,
+   "w": "ledger"
+  },
+  {
+   "t": 1.813708,
+   "d": 0.710791,
+   "w": "append-only"
+  },
+  {
+   "t": 2.904416,
+   "d": 0.183833,
+   "w": "and"
+  },
+  {
+   "t": 3.08825,
+   "d": 0.392166,
+   "w": "reject"
+  },
+  {
+   "t": 3.492666,
+   "d": 0.171583,
+   "w": "any"
+  },
+  {
+   "t": 3.676458,
+   "d": 0.502458,
+   "w": "receipt"
+  },
+  {
+   "t": 4.289208,
+   "d": 0.147041,
+   "w": "that"
+  },
+  {
+   "t": 4.448541,
+   "d": 0.220583,
+   "w": "says"
+  },
+  {
+   "t": 4.681375,
+   "d": 0.63725,
+   "w": "otherwise"
+  }
+ ],
+ "hash": "761cdb751f"
+}

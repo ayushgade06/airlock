@@ -1,0 +1,251 @@
+1
+00:00:00,886 --> 00:00:02,957
+If you're an independent clinician,
+
+2
+00:00:02,957 --> 00:00:05,651
+AI could write your referral letters in seconds.
+
+3
+00:00:06,286 --> 00:00:08,675
+But cloud AI needs your patient's data,
+
+4
+00:00:08,675 --> 00:00:10,109
+and the model on your laptop
+
+5
+00:00:10,109 --> 00:00:11,676
+is too small for the job.
+
+6
+00:00:12,453 --> 00:00:13,801
+Airlock splits the work with
+
+7
+00:00:13,801 --> 00:00:16,213
+Firebase AI Logic hybrid inference.
+
+8
+00:00:16,831 --> 00:00:20,066
+Gemini Nano strips the identifiers on your device.
+
+9
+00:00:20,066 --> 00:00:22,750
+Cloud Gemini writes from placeholders.
+
+10
+00:00:22,750 --> 00:00:25,213
+Then the real names are restored locally.
+
+11
+00:00:25,943 --> 00:00:28,051
+Here's a synthetic knee referral.
+
+12
+00:00:28,051 --> 00:00:30,367
+This laptop can't run Gemini Nano,
+
+13
+00:00:30,367 --> 00:00:32,242
+so you're seeing the Lite shield:
+
+14
+00:00:32,242 --> 00:00:35,268
+on-device patterns, plus a required human review.
+
+15
+00:00:35,965 --> 00:00:38,477
+The patterns missed the suburb, Kothrud,
+
+16
+00:00:38,477 --> 00:00:40,499
+and the employer, Swiftbite.
+
+17
+00:00:40,499 --> 00:00:43,171
+Select each one, redact it,
+
+18
+00:00:43,171 --> 00:00:44,885
+and it becomes a placeholder.
+
+19
+00:00:45,541 --> 00:00:47,097
+Before anything is sent,
+
+20
+00:00:47,097 --> 00:00:49,646
+you see exactly what leaves the device.
+
+21
+00:00:49,646 --> 00:00:51,288
+Placeholders only.
+
+22
+00:00:51,288 --> 00:00:52,990
+Zero identifiers.
+
+23
+00:00:53,686 --> 00:00:55,352
+Cloud Gemini writes the letter
+
+24
+00:00:55,352 --> 00:00:56,858
+from that redacted text.
+
+25
+00:00:57,453 --> 00:01:00,431
+The real names come back on the laptop, underlined.
+
+26
+00:01:00,431 --> 00:01:03,088
+And you can always open what the cloud actually saw.
+
+27
+00:01:03,741 --> 00:01:05,505
+Every request that really ran in
+
+28
+00:01:05,505 --> 00:01:07,368
+the cloud leaves a receipt:
+
+29
+00:01:07,368 --> 00:01:10,738
+the exact redacted payload, and identifiers sent,
+
+30
+00:01:10,738 --> 00:01:11,386
+zero.
+
+31
+00:01:12,072 --> 00:01:14,804
+Firestore rules keep the ledger append-only,
+
+32
+00:01:14,804 --> 00:01:17,352
+and reject any receipt that says otherwise.
+
+33
+00:01:17,941 --> 00:01:20,061
+Light tasks, like a patient summary,
+
+34
+00:01:20,061 --> 00:01:23,762
+are routed to Gemini Nano alone, even offline.
+
+35
+00:01:23,762 --> 00:01:25,968
+That needs capable Chrome hardware,
+
+36
+00:01:25,968 --> 00:01:27,289
+so it isn't filmed here.
+
+37
+00:01:27,886 --> 00:01:31,538
+Offline without Nano, Airlock refuses to run.
+
+38
+00:01:31,538 --> 00:01:33,668
+It keeps your note, and tells you why.
+
+39
+00:01:34,241 --> 00:01:37,302
+The on-device model is the bouncer, not the backup.
+
+40
+00:01:37,886 --> 00:01:40,386
+PREFER_ON_DEVICE sounds private.
+
+41
+00:01:40,386 --> 00:01:42,187
+But if Nano is missing,
+
+42
+00:01:42,187 --> 00:01:44,246
+it silently falls back to the cloud,
+
+43
+00:01:44,246 --> 00:01:45,323
+with the raw note.
+
+44
+00:01:45,953 --> 00:01:49,103
+So raw text only goes to ONLY_ON_DEVICE.
+
+45
+00:01:49,103 --> 00:01:51,664
+Redacted text may PREFER_IN_CLOUD.
+
+46
+00:01:51,664 --> 00:01:52,926
+And every badge comes
+
+47
+00:01:52,926 --> 00:01:54,971
+from the SDK's inferenceSource.
+
+48
+00:01:55,586 --> 00:01:58,515
+An egress guard re-checks every payload.
+
+49
+00:01:58,515 --> 00:02:00,316
+Even a phone number re-formatted
+
+50
+00:02:00,316 --> 00:02:01,760
+with a dash is blocked.
+
+51
+00:02:02,274 --> 00:02:04,283
+130 unit tests pass,
+
+52
+00:02:04,283 --> 00:02:07,566
+and 10 end-to-end tests pass against the live app.
+
+53
+00:02:08,086 --> 00:02:09,740
+App Check is enforced.
+
+54
+00:02:09,740 --> 00:02:12,522
+A request without a token gets a 401.
+
+55
+00:02:12,522 --> 00:02:14,348
+Remote Config switches the cloud
+
+56
+00:02:14,348 --> 00:02:16,037
+model without a redeploy.
+
+57
+00:02:16,553 --> 00:02:18,538
+And the eval is honest.
+
+58
+00:02:18,538 --> 00:02:23,575
+Patterns alone reach 58.5% recall at 100% precision,
+
+59
+00:02:23,575 --> 00:02:26,994
+but find only 17 of 44 names.
+
+60
+00:02:26,994 --> 00:02:29,688
+Closing that gap is Gemini Nano's job.
+
+61
+00:02:30,332 --> 00:02:31,322
+Airlock.
+
+62
+00:02:31,322 --> 00:02:32,455
+Cloud-grade AI.
+
+63
+00:02:32,455 --> 00:02:34,567
+Patient identity stays on your machine.

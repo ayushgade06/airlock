@@ -1,0 +1,127 @@
+Skip to content
+Airlock
+Workspace
+Egress ledger
+Eval lab
+How it works
+Online
+Lite shield
+Workspace
+
+Identifiers are found and replaced on this device. The cloud only ever sees placeholders.
+
+History
+01
+INPUT
+Document
+Patient-friendly summary
+Cloud, redacted
+Medication list
+Cloud, redacted
+Referral letter
+Cloud, redacted
+SOAP note
+Cloud, redacted
+
+Lite shield: pattern detection only. Names, places and organisations may be missed. Select them and redact.
+
+Type for manual redaction
+Person
+Place
+Organisation
+Date
+Phone
+Email
+ID number
+URL / IP
+Redact selection
+Select text, then Ctrl+Shift+R. Click a highlight to exclude it.
+Edit text
+Physio visit 12/03/2026. Patient: Rahul Deshpande, 34 M, UHID PN-448812, ph +91 98201 44321.
+Lives in Kothrud, Pune 411038. Works as a delivery rider for Swiftbite.
+Referred by Dr. Meera Kulkarni (physiotherapist, Kulkarni Physio Clinic).
+
+Hx: twisting injury L knee during football 3 weeks ago. Swelling settled, but Rahul reports giving way on stairs and locking twice this week. No previous knee surgery.
+O/E: mild effusion, medial joint line tenderness, McMurray +ve medially, Lachman firm end-feel, ROM 0-110.
+Mx so far: quads strengthening, ice, Tab Etoricoxib 60 mg OD x 5 days.
+Plan: refer to Dr. Anand Joshi, orthopaedics at Sahyadri Hospital, for MRI and opinion re medial meniscus tear. Wife Sunita Deshpande (9822012345) will bring him.
+
+Highlighted text is detected locally as identifying information.
+
+Will be replaced with placeholders
+
+DATE
+
+12/03/2026
+
+PERSON
+
+Rahul Deshpande
+Meera Kulkarni
+Anand Joshi
+Sunita Deshpande
+
+ID NUMBER
+
+PN-448812
+
+PHONE
+
++91 98201 44321
+9822012345
+
+PLACE
+
+Kothrud
+Pune
+411038
+
+ORGANISATION
+
+Swiftbite
+Kulkarni Physio Clinic
+Sahyadri Hospital
+02
+AIRLOCK
+Detect identifiers
+Patterns, on device
+1 ms
+
+Patterns only (Lite shield)
+
+Review
+Confirmed
+
+14 identifier occurrence(s) will stay on this device
+
+Route
+Redacted → cloud
+
+Long-form writing goes to cloud Gemini, but only after identifiers are replaced on this device.
+
+Generate
+Cloud Gemini
+
+Sending redacted text to cloud Gemini
+
+5
+Restore names
+Waiting
+6
+Log
+Waiting
+What leaves this device
+0 identifiers
+Working…
+
+Ctrl + Enter · only the text above, with placeholders
+
+03
+OUTPUT
+
+Synthetic samples only. Airlock assists documentation; it does not provide medical advice. Not a compliance certification: the clinician reviews all output.
+
+App Check verified
+policy rc-qsrczy
+uid ZKgSKe…
+Diagnostics

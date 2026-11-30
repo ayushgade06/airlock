@@ -1,0 +1,84 @@
+{
+ "spoken": "Before anything is sent, you see exactly what leaves the device. Placeholders only. Zero identifiers.",
+ "voice": "en-US-AvaMultilingualNeural",
+ "rate": "+2%",
+ "duration": 7.728,
+ "words": [
+  {
+   "t": 0.073541,
+   "d": 0.428916,
+   "w": "Before"
+  },
+  {
+   "t": 0.514708,
+   "d": 0.367666,
+   "w": "anything"
+  },
+  {
+   "t": 0.894625,
+   "d": 0.110291,
+   "w": "is"
+  },
+  {
+   "t": 1.004916,
+   "d": 0.404416,
+   "w": "sent"
+  },
+  {
+   "t": 1.629916,
+   "d": 0.110291,
+   "w": "you"
+  },
+  {
+   "t": 1.752458,
+   "d": 0.232833,
+   "w": "see"
+  },
+  {
+   "t": 1.997541,
+   "d": 0.6005,
+   "w": "exactly"
+  },
+  {
+   "t": 2.610291,
+   "d": 0.171583,
+   "w": "what"
+  },
+  {
+   "t": 2.794125,
+   "d": 0.281875,
+   "w": "leaves"
+  },
+  {
+   "t": 3.076,
+   "d": 0.073541,
+   "w": "the"
+  },
+  {
+   "t": 3.16175,
+   "d": 0.625,
+   "w": "device"
+  },
+  {
+   "t": 4.178916,
+   "d": 0.686291,
+   "w": "Placeholders"
+  },
+  {
+   "t": 4.926458,
+   "d": 0.502458,
+   "w": "only"
+  },
+  {
+   "t": 5.821083,
+   "d": 0.576,
+   "w": "Zero"
+  },
+  {
+   "t": 6.446083,
+   "d": 0.943625,
+   "w": "identifiers"
+  }
+ ],
+ "hash": "d92e0d1601"
+}

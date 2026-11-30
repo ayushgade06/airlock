@@ -1,0 +1,154 @@
+Skip to content
+Airlock
+Workspace
+Egress ledger
+Eval lab
+How it works
+Online
+Lite shield
+Workspace
+
+Identifiers are found and replaced on this device. The cloud only ever sees placeholders.
+
+History
+01
+INPUT
+Review mode
+Document
+Patient-friendly summary
+Cloud, redacted
+Medication list
+Cloud, redacted
+Referral letter
+Cloud, redacted
+SOAP note
+Cloud, redacted
+
+Lite shield: pattern detection only. Names, places and organisations may be missed. Select them and redact.
+
+Type for manual redaction
+Person
+Place
+Organisation
+Date
+Phone
+Email
+ID number
+URL / IP
+Redact selection
+Select text, then Ctrl+Shift+R. Click a highlight to exclude it.
+Edit text
+Physio visit 12/03/2026. Patient: Rahul Deshpande, 34 M, UHID PN-448812, ph +91 98201 44321.
+Lives in Kothrud, Pune 411038. Works as a delivery rider for Swiftbite.
+Referred by Dr. Meera Kulkarni (physiotherapist, Kulkarni Physio Clinic).
+
+Hx: twisting injury L knee during football 3 weeks ago. Swelling settled, but Rahul reports giving way on stairs and locking twice this week. No previous knee surgery.
+O/E: mild effusion, medial joint line tenderness, McMurray +ve medially, Lachman firm end-feel, ROM 0-110.
+Mx so far: quads strengthening, ice, Tab Etoricoxib 60 mg OD x 5 days.
+Plan: refer to Dr. Anand Joshi, orthopaedics at Sahyadri Hospital, for MRI and opinion re medial meniscus tear. Wife Sunita Deshpande (9822012345) will bring him.
+
+Highlighted text is detected locally as identifying information.
+
+Will be replaced with placeholders
+
+DATE
+
+12/03/2026
+
+PERSON
+
+Rahul Deshpande
+Meera Kulkarni
+Anand Joshi
+Sunita Deshpande
+
+ID NUMBER
+
+PN-448812
+
+PHONE
+
++91 98201 44321
+9822012345
+
+PLACE
+
+Pune
+411038
+
+ORGANISATION
+
+Kulkarni Physio Clinic
+Sahyadri Hospital
+02
+AIRLOCK
+Detect identifiers
+Patterns, on device
+1 ms
+
+Patterns only (Lite shield)
+
+Review
+Needs review
+
+Lite shield: check the highlights and confirm
+
+Route
+Redacted → cloud
+
+Long-form writing goes to cloud Gemini, but only after identifiers are replaced on this device.
+
+4
+Generate
+Waiting
+5
+Restore names
+Waiting
+6
+Log
+Waiting
+What leaves this device
+0 identifiers
+kept on device
+13
+kept on device
+placeholders
+12
+placeholders
+tokens out
+~272
+tokens out
+Write a formal referral letter from the treating clinician to the specialist named in the notes (or "Dear Colleague" if none). Include: reason for referral, relevant history, examination findings, current management, and the specific question for the specialist. Keep it under 350 words. Sign off with the treating clinician exactly as referenced in the notes.
+
+Notes:
+"""
+Physio visit [DATE_1]. Patient: [PERSON_1], 34 M, UHID [ID_1], ph [PHONE_1].
+Lives in Kothrud, [PLACE_1] [PLACE_2]. Works as a delivery rider for Swiftbite.
+Referred by Dr. [PERSON_2] (physiotherapist, [ORG_1]).
+
+Hx: twisting injury L knee during football 3 weeks ago. Swelling settled, but [PERSON_1] reports giving way on stairs and locking twice this week. No previous knee surgery.
+O/E: mild effusion, medial joint line tenderness, McMurray +ve medially, Lachman firm end-feel, ROM 0-110.
+Mx so far: quads strengthening, ice, Tab Etoricoxib 60 mg OD x 5 days.
+Plan: refer to Dr. [PERSON_3], orthopaedics at [ORG_2], for MRI and opinion re medial meniscus tear. Wife [PERSON_4] ([PHONE_2]) will bring him.
+"""
+
+Exact text handed to Firebase AI Logic. Checked by the egress guard before sending.
+
+Lite shield. Patterns can miss names and places. I reviewed the highlighted text and redacted anything identifying.
+Send redacted text to Gemini
+
+Ctrl + Enter · only the text above, with placeholders
+
+03
+OUTPUT
+
+Your document appears here
+
+With real names restored on this device. You can always inspect exactly what the cloud saw.
+
+Synthetic samples only. Airlock assists documentation; it does not provide medical advice. Not a compliance certification: the clinician reviews all output.
+
+App Check verified
+policy rc-qsrczy
+uid ZKgSKe…
+Diagnostics

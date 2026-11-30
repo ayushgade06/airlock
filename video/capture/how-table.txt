@@ -1,0 +1,86 @@
+Skip to content
+Airlock
+Workspace
+Egress ledger
+Eval lab
+How it works
+Online
+Lite shield
+
+HOW AIRLOCK WORKS
+
+The on-device model is the bouncer, not the backup.
+
+Clinicians could save hours with cloud AI, but only by pasting identifiable patient data into someone else's servers. On-device AI is private but too small for long documents. Airlock uses Firebase AI Logic hybrid inference to get both: Gemini Nano inside Chrome strips every identifier, cloud Gemini writes from placeholders, and the real names are restored on the clinician's machine.
+
+The airlock
+
+THIS DEVICE (CHROME)
+
+Clinical note
+
+Rahul Deshpande, ph +91 98201 44321, seen by Dr. Meera Kulkarni…
+
+Detect & review
+
+Gemini Nano (JSON-constrained) + patterns find identifiers. You confirm.
+
+Vault
+
+[PERSON_1] ↔ Rahul Deshpande. AES-GCM in IndexedDB, non-extractable key.
+
+Egress guard
+
+Deterministic check: no vault value, alias, or reformatted number may leave.
+
+GOOGLE CLOUD
+
+Gemini via AI Logic
+
+Sees only “[PERSON_1] … [PHONE_1]”. App Check-attested.
+
+Firestore ledger
+
+Exact redacted payload per request. Append-only.
+
+The reply comes back with placeholders and is re-identified on the device. The cloud never holds the mapping.
+
+Inference mode is chosen per step, by what the data is
+
+Airlock never uses PREFER_ON_DEVICE: when Gemini Nano is unavailable it silently falls back to the cloud, which would ship the raw note off-device. Every response's badge comes from the SDK's inferenceSource, not from what we intended.
+
+STEP	DATA	INFERENCEMODE	WHY
+Detect identifiers	Raw note	
+ONLY_ON_DEVICE	Raw text must never fall back to the cloud. If Gemini Nano is missing, the call fails and Airlock uses patterns plus human review instead.
+Light task (summary, med list)	Raw note	
+ONLY_ON_DEVICE	Fits Gemini Nano: zero egress, works offline.
+Heavy task (referral, SOAP)	Redacted note	
+PREFER_IN_CLOUD	Cloud quality for long writing. If the network drops, the SDK falls back to Nano, which is harmless because the text is already redacted.
+Second-pass leak check	Redacted note	
+ONLY_ON_DEVICE	Nano re-reads the outbound text for anything that survived.
+Restore names	Model output	
+No model	Deterministic local substitution from the encrypted vault.
+Privacy invariants
+Raw text only runs ONLY_ON_DEVICE. A raw-text result that reports a cloud source is discarded.
+Every outbound payload passes the egress guard. Case, spacing and digit-format variants are all caught. Covered by unit and integration tests.
+Firestore stores redacted text only. Rules enforce a closed schema, size caps, owner-only access and an append-only ledger with identifiersSent == 0.
+The vault never leaves the device. Encrypted with a non-extractable WebCrypto key in IndexedDB.
+Lite shield fails closed. Without Gemini Nano, nothing goes to the cloud until a human confirms the review.
+Firebase underneath
+AI Logic. Three model roles, two hybrid modes, on-device structured output, initializeDeviceModel with download progress.
+App Check. reCAPTCHA Enterprise on the hosted app; debug tokens only in development.
+Authentication. Anonymous sign-in scopes each browser’s data. Nothing personal is collected.
+Firestore. Redacted documents and the egress ledger, offline-persistent.
+Remote Config. Cloud model name and privacy policy knobs, updated in real time without a redeploy.
+Honest limits
+De-identification is assistive, not a guarantee. Detection can miss things; that is why review is part of the flow and the Eval lab measures misses openly.
+Airlock is designed around de-identification principles (e.g. HIPAA Safe Harbor's identifier list, India's DPDP Act). It is not a compliance certification.
+The clinician reviews all generated text. Airlock does not give medical advice.
+Gemini Nano needs desktop Chrome on capable hardware. Elsewhere Airlock runs as the Lite shield.
+
+Synthetic samples only. Airlock assists documentation; it does not provide medical advice. Not a compliance certification: the clinician reviews all output.
+
+App Check verified
+policy rc-qsrczy
+uid ZKgSKe…
+Diagnostics
